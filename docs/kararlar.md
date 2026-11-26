@@ -1,5 +1,7 @@
 # yorungez — Karar kaydı
 
+**K-064 environment update / 26 November 2026:** Local Fastlane startup repaired by aligning the Ruby pin to installed Homebrew Ruby 4.0.10 and Bundler 4.1.0. Fastlane remains 2.241.2; gem dependencies are unchanged. Lane discovery passed; no build or upload was run. [Evidence](mobile-ios-release.md#local-setup).
+
 **K-066 / 14 November 2026 — 30-day observing plan:** Offer a daily astronomical plan from the Web and native Calendar for the next 30 local dates. Show regional cloud assessment for the next 48 hours and allow verified accounts to schedule a weather-dependent email in advance. [Scope and verification](local-observing-opportunities.md).
 
 **K-065 / 14 November 2026 — Local observing opportunities:** Keep Web primary navigation in the order Sky, Tonight, Calendar and My Notebook, with the guide below. The native drawer begins with Tonight, Calendar and the guide. Extend the bilingual guide with location-based Moon, naked-eye planet, lunar eclipse and selected meteor forecasting using the shared API and existing verified-account email channel. [Scope and data sources](local-observing-opportunities.md).

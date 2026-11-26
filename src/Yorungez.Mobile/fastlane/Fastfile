@@ -1,6 +1,7 @@
 require 'json'
 require 'shellwords'
 require 'open3'
+require 'uri'
 
 default_platform(:ios)
 
@@ -42,14 +43,42 @@ def release_build
   required_value('IOS_BUILD_NUMBER', /\A[1-9]\d*\z/)
 end
 
+def verify_package_config!(expected_root, expected_version)
+  path = File.join(APP_ROOT, '.dart_tool/package_config.json')
+  UI.user_error!('Missing .dart_tool/package_config.json') unless File.file?(path)
+  config = JSON.parse(File.read(path))
+  raw_root = config['flutterRoot'].to_s
+  actual_root = if raw_root.start_with?('file://')
+                  URI::DEFAULT_PARSER.unescape(URI.parse(raw_root).path)
+                else
+                  raw_root
+                end
+  actual_root = File.realpath(actual_root) if !actual_root.empty? && File.exist?(actual_root)
+  expected_real = File.exist?(expected_root) ? File.realpath(expected_root) : expected_root
+  actual_version = config['flutterVersion'].to_s
+  return if actual_root == expected_real && actual_version == expected_version
+
+  UI.user_error!(
+    ".dart_tool/package_config.json points to Flutter #{actual_version} (#{actual_root}) " \
+    "instead of pinned #{expected_version} (#{expected_real}). " \
+    'Another process (such as an IDE Dart/Flutter extension on a different SDK) overwrote it; ' \
+    'align the IDE Flutter SDK with .flutter-version and retry.'
+  )
+end
+
 platform :ios do
   private_lane :prepare do
     sdk = JSON.parse(app_command(flutter_binary, '--version', '--machine'))
     pinned = File.read(File.join(APP_ROOT, '.flutter-version')).strip
     UI.user_error!("Flutter #{pinned} required; select it with FLUTTER_BIN") unless sdk['frameworkVersion'] == pinned
+    # Dart run and Xcode child processes must resolve the same SDK as Flutter.
+    ENV['FLUTTER_ROOT'] = sdk.fetch('flutterRoot')
+    ENV['PATH'] = "#{File.join(ENV['FLUTTER_ROOT'], 'bin')}#{File::PATH_SEPARATOR}#{ENV.fetch('PATH')}"
     app_command(flutter_binary, 'pub', 'get', '--enforce-lockfile')
+    verify_package_config!(ENV['FLUTTER_ROOT'], pinned)
     app_command(dart_binary, 'run', 'tool/stage_assets.dart')
     app_command(flutter_binary, 'gen-l10n')
+    sdk
   end
 
   private_lane :quality_checks do
@@ -64,8 +93,9 @@ platform :ios do
 
   desc 'Analyze, check bundled assets and build an unsigned release (no Apple credentials)'
   lane :verify do
-    prepare
+    sdk = prepare
     quality_checks
+    verify_package_config!(sdk.fetch('flutterRoot'), sdk.fetch('frameworkVersion'))
     app_command(flutter_binary, 'build', 'ios', '--release', '--no-codesign', '--no-pub')
     app_command('python3', 'tool/verify_ios_ffi.py', 'build/ios/iphoneos/Runner.app')
   end
@@ -88,10 +118,11 @@ platform :ios do
     end
     version = release_version
     number = release_build
-    prepare
+    sdk = prepare
     quality_checks
     app_command(flutter_binary, 'build', 'ios', '--release', '--config-only',
                 '--no-codesign', '--no-pub', '--build-name', version, '--build-number', number)
+    verify_package_config!(sdk.fetch('flutterRoot'), sdk.fetch('frameworkVersion'))
     # Overrides are scoped to this archive, preserving local Xcode signing settings.
     settings = {
       'YORUNGEZ_TEAM_ID' => team,

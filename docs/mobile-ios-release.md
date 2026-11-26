@@ -8,7 +8,7 @@ The existing Runner project is retained, with display name **Yorungez**, bundle 
 
 An App Store provisioning profile was created for this exact bundle and the renewed distribution certificate expiring **5 November 2027**. The local private configuration points to the existing `.p8` file outside this repository. Fastlane passes the selected certificate's SHA-1 identity selector to Xcode and obtains its SHA-256 fingerprint from the same Keychain. The IPA verifier checks the actual signer and provisioning profile against the SHA-256 fingerprint and verifies the bundle and version before upload. Signing settings use Runner-specific variables so Swift package resource targets are not assigned an application provisioning profile.
 
-Fastlane **2.241.2**, Ruby **4.0.9** and the resolved Gemfile lock are checked in. The owner's existing Flutter 3.47.9 / Dart 3.13.7 workspace and lockfile are now matched by `.flutter-version` and mobile CI (revision `c197ca5199e9ee5661e865596c9c07294dfab51c`). The SDK installed on the machine was not upgraded. Host science check scripts omit GCC-only static-runtime flags on macOS so Apple's Clang can compile the same pinned native sources; reference inputs and tolerances are unchanged.
+Fastlane **2.241.2**, Ruby **4.0.10** and Bundler **4.1.0** are pinned in the current release files. The owner's existing Flutter 3.47.9 / Dart 3.13.7 workspace and lockfile are now matched by `.flutter-version` and mobile CI (revision `c197ca5199e9ee5661e865596c9c07294dfab51c`). The SDK installed on the machine was not upgraded. Host science check scripts omit GCC-only static-runtime flags on macOS so Apple's Clang can compile the same pinned native sources; reference inputs and tolerances are unchanged.
 
 | Lane | Behavior |
 |---|---|
@@ -21,7 +21,11 @@ Fastlane **2.241.2**, Ruby **4.0.9** and the resolved Gemfile lock are checked i
 
 ## Local setup
 
+**26 November 2026 environment repair:** Homebrew now provides Ruby 4.0.10; the project Ruby pin and lockfile were aligned to it with Bundler 4.1.0. Gem dependency versions are unchanged. `bundle exec fastlane lanes` passed with all four public lanes. This check did not build or upload an app. An older RVM shell hook may warn on directory entry; explicitly select the Homebrew PATH below to avoid system Ruby 2.6.
+
 Use the pinned Ruby through a version manager or an already matching installation. On this Mac the matching Ruby is at `/opt/homebrew/opt/ruby/bin`; system Ruby 2.6 cannot run this bundle. Dependencies are installed under the repository's ignored `.local/ios-gems`, not system Ruby.
+
+On this Mac, Flutter 3.47.9 / Dart 3.13.7 was restored in the separate `/Users/emremert/development/flutter-3.47.9` checkout on 26 November after the main SDK moved to 3.50.1. The ignored `fastlane/.env` selects its executable through `FLUTTER_BIN`; the global SDK is unchanged. The checkout matches pinned revision `c197ca5199e9ee5661e865596c9c07294dfab51c`.
 
 From `src/Yorungez.Mobile`:
 
@@ -105,3 +109,7 @@ The first practical delivery target is an internal TestFlight build; team, signi
 - [Fastlane App Store Connect API authentication](https://docs.fastlane.tools/app-store-connect-api/)
 - [Apple SDK upload requirements](https://developer.apple.com/news/?id=ueeok6yw)
 - [Apple in-app account deletion requirement](https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion)
+
+**26 November SDK verification:** Flutter reports 3.47.9 / Dart 3.13.7. The local lockfile previously resolved under 3.50.1 required compatible analyzer/test dependencies; it was backed up under ignored `.local/pubspec-before-flutter-3.47.9.lock` and regenerated with the pinned SDK. `flutter pub get --enforce-lockfile` then passed. Full archive/upload verification remains separate.
+
+**26 November archive SDK consistency & TestFlight upload:** Archives failed with missing `Hyphens` APIs and subsequent runs failed `--enforce-lockfile` because the active IDE Dart/Flutter extension was attached to global Flutter 3.50.1 and rewrote `pubspec.lock` and `.dart_tool/package_config.json` mid-build. The workspace IDE SDK is now pinned to `/Users/emremert/development/flutter-3.47.9` with `dart.runPubGetOnPubspecChanges: "prompt"` in a locally excluded `.vscode/settings.json` (`.git/info/exclude`), `pubspec.lock` was restored to the committed Flutter 3.47.9 lockfile, and `fastlane/Fastfile` now checks `.dart_tool/package_config.json` against the pinned SDK root and version before building/archiving. `bundle exec fastlane ios beta` then passed all 21 steps for **1.0.2 (8)** (`Yorungez-1.0.2-8.ipa`) — including locked dependency resolution, analysis, offline science/planning/satellite/magnetic checks, Flutter tests, signed Xcode archive/export, `verify_ios_ipa.py` (8 native entry points, certificate, profile, bundle and version), and upload to App Store Connect app **6831956323**. Processing, tester selection, App Review and release remain separate in App Store Connect (no external invitations or App Review submission).
