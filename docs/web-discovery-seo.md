@@ -1,5 +1,7 @@
 # Global Web discovery and responsible measurement — K-057
 
+Current availability/brand update: [K-067, 4 December 2026](brand-discovery.md) supersedes the historical all-platforms-coming-soon copy below. The iPhone/iPad app is publicly available; Android remains coming soon. Earlier setup and acceptance records remain dated evidence.
+
 Owner request: 6 November 2026. Grow Yorungez's global visibility and sourced public knowledge library while preserving the fast full-screen sky, open-source code, free/ad-free direction and shared native app. Native Android/iOS release is **coming soon**; do not invent store links or legal charity/tax status.
 
 ## Delivery contract

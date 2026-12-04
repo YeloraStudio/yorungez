@@ -19,6 +19,25 @@ for(const lang of ['en','tr'])for(const suffix of paths){
   assert.ok(schema.some(s=>s['@type']==='Article'&&s.inLanguage===lang&&s.citation.length>=1));
   assert.ok(html.includes('https://')&&html.includes('<article'));
  }
+ if(suffix===''){
+  const graph=[...html.matchAll(/<script type="application\/ld\+json">([^<]+)<\/script>/g)].flatMap(m=>JSON.parse(m[1])['@graph']??[]);
+  const website=graph.find(s=>s['@type']==='WebSite');
+  assert.equal(website?.name,'Yorungez');
+  assert.deepEqual(website?.alternateName,['Yörüngez','yorungez.com']);
+  assert.equal(website?.url,'https://yorungez.com');
+  const title=lang==='tr'?'Yörüngez | Canlı Gökyüzü Haritası':'Yorungez | Live Sky Map';
+  assert.ok(html.includes(`<title>${title}</title>`));
+  assert.match(html,/<h1[^>]*>(?:Yörüngez|Yorungez)/);
+ }
+ if(suffix==='/mobile'){
+  const schema=[...html.matchAll(/<script type="application\/ld\+json">([^<]+)<\/script>/g)].map(m=>JSON.parse(m[1])).find(s=>s['@type']==='MobileApplication');
+  assert.equal(schema?.operatingSystem,'iOS');
+  assert.equal(schema?.installUrl,'https://apps.apple.com/app/id6831956323');
+  assert.equal(schema?.offers.price,'0');
+  assert.ok(html.includes('href="https://apps.apple.com/app/id6831956323"'));
+  assert.ok(html.includes('name="apple-itunes-app" content="app-id=6831956323"'));
+  assert.ok(!html.includes('play.google.com/store/apps/details'));
+ }
 }
 assert.ok(!sitemap.includes('/account/')&&!sitemap.includes('/api/')&&!sitemap.includes('/lab/'));
 const robots=await fs.readFile(path.join(dist,'server/app/robots.txt.body'),'utf8');

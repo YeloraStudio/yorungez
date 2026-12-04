@@ -1,8 +1,8 @@
-# yorungez
+# Yörüngez
 
-[Canlı Web gökyüzü](https://yorungez.com/tr) · [Astronomi kütüphanesi](https://yorungez.com/tr/library) · [Proje ve bilim](https://yorungez.com/tr/about) · [Android ve iOS — yakında](https://yorungez.com/tr/mobile)
+[Canlı Web gökyüzü](https://yorungez.com/tr) · [Astronomi kütüphanesi](https://yorungez.com/tr/library) · [Proje ve bilim](https://yorungez.com/tr/about) · [iPhone ve iPad uygulaması](https://apps.apple.com/app/id6831956323) · [Android — yakında](https://yorungez.com/tr/mobile)
 
-Ücretsiz, reklamsız ve kâr amacı gütmeyen bir açık kaynak projesi. Mobil uygulamalar geliştiriliyor; **henüz uygulama mağazalarında yayımlanmadı**. İlk sekiz kaynaklı rehber Türkçe ve İngilizcedir. [Keşfedilebilirlik, ölçüm ve yayın kontrolleri](docs/web-discovery-seo.md).
+Yörüngez (Yorungez), ücretsiz, reklamsız ve kâr amacı gütmeyen bir açık kaynak projesi. Web’de ve iPhone/iPad için App Store’da kullanılabilir; Android uygulaması Google Play’de yakında. İlk sekiz kaynaklı rehber Türkçe ve İngilizcedir. [Marka ve yayın durumu](docs/brand-discovery.md) · [Keşfedilebilirlik, ölçüm ve yayın kontrolleri](docs/web-discovery-seo.md).
 
 [Flutter Android/iOS istemcisi](src/Yorungez.Mobile/README.md) tam ekran telefonla takip, bir saniyelik keşif, koordinatlara bağlı kozmik gökyüzü/takımyıldız görselleri, evreli gezegen çizimi ve hesaplanan izleri içerir; yerel SGP4 ve ortak ISS veri endpoint’i de hazırdır. [Güncel uygulama kanıtları ve açık fiziksel/iOS/özellik eşliği işleri](docs/mobile-immersive-discovery-evidence.md) ayrı izlenir.
 
@@ -19,7 +19,7 @@ Mobil hesaplar aynı API profilini, dilini ve sunucu defterini kullanır; müzik
 
 [English](README.md) · [Dokümantasyon](docs/README.md) · [Katkı rehberi](CONTRIBUTING.md) · [Güvenlik](SECURITY.md)
 
-Yorungez, **“Buradan gökyüzünde ne var, nereye bakmalıyım, ne zaman görebilirim?”** sorusuna odaklanan açık kaynak astronomi uygulamasıdır. Adı *yörünge + gezmek* birleşiminden gelir. Tam ekran haritayı keşfetmek için hesap veya ekipman gerekmez. İngilizce ve Türkçe birlikte geliştirilir; varsayılan dil İngilizcedir.
+Yörüngez, **“Buradan gökyüzünde ne var, nereye bakmalıyım, ne zaman görebilirim?”** sorusuna odaklanan açık kaynak astronomi uygulamasıdır. Uluslararası yazımı **Yorungez**, adı *yörünge + gezmek* birleşiminden gelir. Tam ekran haritayı keşfetmek için hesap veya ekipman gerekmez. İngilizce ve Türkçe birlikte geliştirilir; varsayılan dil İngilizcedir.
 
 ## Gündüz ve gece
 

@@ -1,4 +1,4 @@
-# yorungez
+# Yorungez
 
 The [Flutter Android/iOS client](src/Yorungez.Mobile/README.md) now includes a full-screen phone-driven sky, one-second discovery, registered cosmic/constellation imagery, phased solar illustrations and calculated tracks, plus local SGP4 and a shared ISS data endpoint. [Current implementation evidence and physical/iOS/parity limits](docs/mobile-immersive-discovery-evidence.md) remain explicit.
 
@@ -13,9 +13,9 @@ Native accounts now share the API profile, language and server notebook; music/l
 
 **Explore the sky. Understand what you see. Keep your observations.**
 
-[Live Web sky](https://yorungez.com/en) · [Astronomy library](https://yorungez.com/en/library) · [Project & science](https://yorungez.com/en/about) · [Android & iOS — coming soon](https://yorungez.com/en/mobile)
+[Live Web sky](https://yorungez.com/en) · [Astronomy library](https://yorungez.com/en/library) · [Project & science](https://yorungez.com/en/about) · [iPhone & iPad app](https://apps.apple.com/app/id6831956323) · [Android — coming soon](https://yorungez.com/en/mobile)
 
-Free, ad-free and developed as a not-for-profit open-source project. Native apps are in development and are **not yet published in app stores**. The public Web library starts with eight sourced guides in English and Turkish; [discovery, measurement and release checks](docs/web-discovery-seo.md) document the implementation and its limits.
+Free, ad-free and developed as a not-for-profit open-source project. Available on the Web and on the App Store for iPhone and iPad; Android is coming soon on Google Play. Known as **Yörüngez** in Turkish. The public Web library starts with eight sourced guides in English and Turkish; [brand and availability](docs/brand-discovery.md) and [discovery, measurement and release checks](docs/web-discovery-seo.md) document the implementation and its limits.
 
 [![CI](https://github.com/YeloraStudio/yorungez/actions/workflows/ci.yml/badge.svg)](https://github.com/YeloraStudio/yorungez/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/YeloraStudio/yorungez/actions/workflows/codeql.yml/badge.svg)](https://github.com/YeloraStudio/yorungez/actions/workflows/codeql.yml)
@@ -110,7 +110,7 @@ Pinned catalogues + frozen JPL / USNO / Astropy references
 |---|---|
 | Backend | C# / .NET 10, ASP.NET Core, EF Core, JWT access tokens and refresh sessions |
 | Application | CQRS, MediatR **12.5.0 (Apache-2.0)**, module-owned persistence |
-| Frontend | Next.js 16.4.3, React 19.3.1, TypeScript 5.9.3, Canvas/WebGL and a sky worker |
+| Frontend | Next.js 16.4.6, React 19.3.1, TypeScript 5.9.3, Canvas/WebGL and a sky worker |
 | Verification | .NET/Node tests, Python reference tooling, source manifests and frozen independent evidence |
 
 PostGIS is a possible future tool for terrestrial searches, light pollution and terrain analysis. It is not required for celestial coordinates or simple location storage. See [architecture decisions](docs/README.md#architecture-decisions).
