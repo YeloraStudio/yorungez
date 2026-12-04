@@ -14,6 +14,10 @@ for(const lang of ['en','tr'])for(const suffix of paths){
  assert.ok(html.includes('name="description"'));assert.ok(html.includes('property="og:image"'));assert.ok(html.includes('name="twitter:card"'));
  assert.ok(html.includes('name="msvalidate.01"'));assert.ok(!html.includes('content="noindex'));
  assert.ok(sitemap.includes(`<loc>https://yorungez.com/${lang}${suffix}</loc>`));
+ if(['','/about','/mobile'].includes(suffix)){
+  const entry=sitemap.split('<url>').find(entry=>entry.includes(`<loc>https://yorungez.com/${lang}${suffix}</loc>`));
+  assert.ok(entry?.includes('<lastmod>2026-12-04</lastmod>'));
+ }
  if(suffix.startsWith('/library/')){
   const schema=[...html.matchAll(/<script type="application\/ld\+json">([^<]+)<\/script>/g)].map(m=>JSON.parse(m[1]));
   assert.ok(schema.some(s=>s['@type']==='Article'&&s.inLanguage===lang&&s.citation.length>=1));
