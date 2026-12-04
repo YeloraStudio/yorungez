@@ -1,5 +1,7 @@
 # yorungez çalışma rehberi
 
+**K-067 / 4 December 2026 — Brand discovery:** Use **Yörüngez** in Turkish public copy and **Yorungez** in English. Keep one global WebSite identity with the Turkish spelling as an alternate name, retain the domain and source logo assets, and preserve language-specific canonicals. iPhone/iPad is publicly available on the App Store; Android remains coming soon until public production access is verified. Diagnose indexing separately from spelling correction; do not promise rankings or add meta keywords. [Verified Search Console baseline, Web delivery and App Store draft](docs/brand-discovery.md). Store metadata requiring Apple review must not be reported as live.
+
 **K-066 / 14 November 2026 — 30-day observing plan:** The Calendar opens 30 local dates for the Moon, supported planets and celestial events. Load the chosen date on demand. Use astronomical geometry for the whole plan and regional cloud forecasts in the final 48 hours. Verified users can opt into a one-time weather-dependent reminder in advance. [Behavior and verification](docs/local-observing-opportunities.md).
 
 **K-065 / 14 November 2026 — Local observing opportunities:** The owner approved free, location-based Moon, planet and celestial-event guidance. Web primary navigation is Sky, Tonight, Calendar and My Notebook, with the guide below. Native navigation begins with Tonight, Calendar and the guide. [Shared forecast, reminders and acceptance](docs/local-observing-opportunities.md). See FR-05 and FR-08.
