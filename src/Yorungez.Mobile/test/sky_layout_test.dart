@@ -76,6 +76,18 @@ void main() {
       expect(frame.points['moon'], isNotNull);
       SkyPainter currentPainter() =>
           tester.widget<CustomPaint>(scene).painter! as SkyPainter;
+      final infoGradient = find.byWidgetPredicate(
+        (widget) =>
+            widget is DecoratedBox &&
+            widget.decoration is BoxDecoration &&
+            (widget.decoration as BoxDecoration).gradient is LinearGradient,
+      );
+      expect(currentPainter().selected, isNull);
+      expect(
+        find.text('Hold a target in the reticle for 1 second'),
+        findsOneWidget,
+      );
+      expect(infoGradient, findsNothing);
       expect(currentPainter().fov, 60);
       expect(find.byTooltip('Zoom in'), findsNothing);
       expect(tester.takeException(), isNull);
@@ -118,6 +130,7 @@ void main() {
         find.text('Hold a target in the reticle for 1 second'),
         findsNothing,
       );
+      expect(infoGradient, findsNothing);
       expect(
         (await SharedPreferences.getInstance()).getBool('sky.dwellEnabled'),
         isFalse,
