@@ -1673,84 +1673,92 @@ class _SkyScreenState extends ConsumerState<SkyScreen>
                         ),
                       ),
                     ),
-                  Positioned(
-                    left: landscape ? 112 : 20,
-                    right: landscape ? 20 : 112,
-                    bottom: 20,
-                    child: ConstrainedBox(
-                      constraints: BoxConstraints(
-                        maxHeight: bounds.maxHeight * .32,
-                      ),
-                      child: SingleChildScrollView(
-                        child: DecoratedBox(
-                          decoration: const BoxDecoration(
-                            gradient: LinearGradient(
-                              begin: Alignment.topCenter,
-                              end: Alignment.bottomCenter,
-                              colors: [Color(0x00000000), Color(0xBB000000)],
+                  if (point != null || _dwellEnabled)
+                    Positioned(
+                      left: landscape ? 112 : 20,
+                      right: landscape ? 20 : 112,
+                      bottom: 20,
+                      child: ConstrainedBox(
+                        constraints: BoxConstraints(
+                          maxHeight: bounds.maxHeight * .32,
+                        ),
+                        child: SingleChildScrollView(
+                          child: DecoratedBox(
+                            decoration: BoxDecoration(
+                              gradient: point == null
+                                  ? null
+                                  : const LinearGradient(
+                                      begin: Alignment.topCenter,
+                                      end: Alignment.bottomCenter,
+                                      colors: [
+                                        Color(0x00000000),
+                                        Color(0xBB000000),
+                                      ],
+                                    ),
                             ),
-                          ),
-                          child: Padding(
-                            padding: const EdgeInsets.all(8),
-                            child: Column(
-                              mainAxisSize: MainAxisSize.min,
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                if (point != null) ...[
-                                  Text(
-                                    point.object.name(language),
-                                    style: Theme.of(context)
-                                        .textTheme
-                                        .headlineMedium
-                                        ?.copyWith(
-                                          color: const Color(0xFFF7F1E6),
-                                        ),
-                                  ),
-                                  const SizedBox(height: 4),
-                                  Text(_brief(point, language, t)),
-
-                                  if (_track?.id == point.object.id)
+                            child: Padding(
+                              padding: const EdgeInsets.all(8),
+                              child: Column(
+                                mainAxisSize: MainAxisSize.min,
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  if (point != null) ...[
                                     Text(
-                                      t.apparentTrack(
-                                        DateFormat(
-                                          "MM-dd HH:mm 'UTC'",
-                                        ).format(_track!.points.first.instant),
-                                        DateFormat(
-                                          "MM-dd HH:mm 'UTC'",
-                                        ).format(_track!.points.last.instant),
+                                      point.object.name(language),
+                                      style: Theme.of(context)
+                                          .textTheme
+                                          .headlineMedium
+                                          ?.copyWith(
+                                            color: const Color(0xFFF7F1E6),
+                                          ),
+                                    ),
+                                    const SizedBox(height: 4),
+                                    Text(_brief(point, language, t)),
+
+                                    if (_track?.id == point.object.id)
+                                      Text(
+                                        t.apparentTrack(
+                                          DateFormat(
+                                            "MM-dd HH:mm 'UTC'",
+                                          ).format(
+                                            _track!.points.first.instant,
+                                          ),
+                                          DateFormat(
+                                            "MM-dd HH:mm 'UTC'",
+                                          ).format(_track!.points.last.instant),
+                                        ),
+                                        style: const TextStyle(
+                                          fontSize: 10,
+                                          color: Color(0xFFC9B6A6),
+                                        ),
                                       ),
+                                    Text(
+                                      t.illustrationPolicy,
                                       style: const TextStyle(
                                         fontSize: 10,
+                                        color: Color(0xFF9EA1A6),
+                                      ),
+                                    ),
+                                    TextButton(
+                                      onPressed: () => context.push(
+                                        '/objects/${point.object.id}',
+                                      ),
+                                      child: Text(t.objectDetails),
+                                    ),
+                                  ] else if (_dwellEnabled)
+                                    Text(
+                                      t.dwellHelp,
+                                      style: const TextStyle(
                                         color: Color(0xFFC9B6A6),
                                       ),
                                     ),
-                                  Text(
-                                    t.illustrationPolicy,
-                                    style: const TextStyle(
-                                      fontSize: 10,
-                                      color: Color(0xFF9EA1A6),
-                                    ),
-                                  ),
-                                  TextButton(
-                                    onPressed: () => context.push(
-                                      '/objects/${point.object.id}',
-                                    ),
-                                    child: Text(t.objectDetails),
-                                  ),
-                                ] else if (_dwellEnabled)
-                                  Text(
-                                    t.dwellHelp,
-                                    style: const TextStyle(
-                                      color: Color(0xFFC9B6A6),
-                                    ),
-                                  ),
-                              ],
+                                ],
+                              ),
                             ),
                           ),
                         ),
                       ),
                     ),
-                  ),
                   if (_onboarding == null && _observer == null && !_loading)
                     Center(
                       child: ConstrainedBox(
