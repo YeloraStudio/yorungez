@@ -1,7 +1,71 @@
 {
   "dso-mel022": {
     "names": {"en": "Pleiades", "tr": "Ülker"},
-    "aliases": ["Pleiades Cluster", "Seven Sisters", "Ülker Kümesi", "Yedi Kız Kardeş"]
+    "aliases": ["The Pleiades", "Pleiades Cluster", "Seven Sisters", "Ülker Kümesi", "Yedi Kız Kardeş"]
+  },
+  "dso-eso056-115": {
+    "names": {"en": "Large Magellanic Cloud", "tr": "Büyük Macellan Bulutu"},
+    "aliases": ["LMC", "Büyük Macellan Gökadası"]
+  },
+  "dso-ngc0292": {
+    "names": {"en": "Small Magellanic Cloud", "tr": "Küçük Macellan Bulutu"},
+    "aliases": ["SMC", "Küçük Macellan Gökadası"]
+  },
+  "dso-b033": {
+    "names": {"en": "Horsehead Nebula", "tr": "Atbaşı Bulutsusu"},
+    "aliases": ["Horsehead", "Barnard 33", "At Başı Bulutsusu"]
+  },
+  "dso-c041": {
+    "names": {"en": "Hyades", "tr": "Hyades Kümesi"},
+    "aliases": ["Hyades Cluster", "Melotte 25"]
+  },
+  "dso-ngc2070": {
+    "names": {"en": "Tarantula Nebula", "tr": "Tarantula Bulutsusu"},
+    "aliases": ["30 Doradus"]
+  },
+  "dso-ngc3372": {
+    "names": {"en": "Carina Nebula", "tr": "Karina Bulutsusu"},
+    "aliases": ["Carina Bulutsusu", "Eta Carinae Nebula"]
+  },
+  "dso-ngc7293": {
+    "names": {"en": "Helix Nebula", "tr": "Helis Bulutsusu"},
+    "aliases": ["Helix Bulutsusu", "Sarmal Bulutsu"]
+  },
+  "dso-ngc6543": {
+    "names": {"en": "Cat’s Eye Nebula", "tr": "Kedi Gözü Bulutsusu"},
+    "aliases": ["Cat's Eye Nebula", "Kedigözü Bulutsusu"]
+  },
+  "dso-ngc5139": {
+    "names": {"en": "Omega Centauri", "tr": "Omega Centauri"},
+    "aliases": ["Omega Centauri Cluster", "Omega Erboğa"]
+  },
+  "dso-ngc7000": {
+    "names": {"en": "North America Nebula", "tr": "Kuzey Amerika Bulutsusu"},
+    "aliases": []
+  },
+  "dso-ngc1952": {
+    "names": {"en": "Crab Nebula", "tr": "Yengeç Bulutsusu"},
+    "aliases": []
+  },
+  "dso-ngc2632": {
+    "names": {"en": "Beehive Cluster", "tr": "Arı Kovanı Kümesi"},
+    "aliases": ["Praesepe", "Arıkovanı Kümesi"]
+  },
+  "dso-ngc6720": {
+    "names": {"en": "Ring Nebula", "tr": "Halka Bulutsusu"},
+    "aliases": []
+  },
+  "dso-ngc6853": {
+    "names": {"en": "Dumbbell Nebula", "tr": "Halter Bulutsusu"},
+    "aliases": []
+  },
+  "dso-hcg092": {
+    "names": {"en": "Stephan’s Quintet", "tr": "Stephan Beşlisi"},
+    "aliases": ["Stephan's Quintet", "Stephan Quintet"]
+  },
+  "dso-ngc5866": {
+    "names": {"en": "Spindle Galaxy", "tr": "İğ Gökadası"},
+    "aliases": ["Spindle", "İğ Galaksisi"]
   },
   "dso-ngc0224": {
     "names": {

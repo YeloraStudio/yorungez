@@ -8,13 +8,900 @@
     "url": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv",
     "sha256": "c93f983dda6780b76b7b2e9271a856a892627710148a982ee98101a54c642fdd"
   },
+  "aliasesById": {
+    "dso-ic4715": [
+      "IC4715",
+      "Small Sgr Star Cloud"
+    ],
+    "dso-ic4725": [
+      "IC4725",
+      "MWSC 2940"
+    ],
+    "dso-ngc0205": [
+      "NGC0205",
+      "2MASX J00402207+4141070",
+      "IRAS 00376+4124",
+      "MCG +07-02-014",
+      "PGC 002429",
+      "UGC 00426"
+    ],
+    "dso-ngc0221": [
+      "NGC0221",
+      "2MASX J00424182+4051546",
+      "IRAS 00399+4035",
+      "MCG +07-02-015",
+      "PGC 002555",
+      "UGC 00452"
+    ],
+    "dso-ngc0224": [
+      "NGC0224",
+      "Andromeda Galaxy",
+      "2MASX J00424433+4116074",
+      "IRAS 00400+4059",
+      "MCG +07-02-016",
+      "PGC 002557",
+      "UGC 00454"
+    ],
+    "dso-ngc0581": [
+      "NGC0581",
+      "MWSC 0124"
+    ],
+    "dso-ngc0598": [
+      "NGC0598",
+      "Triangulum Galaxy",
+      "Triangulum Pinwheel",
+      "2MASX J01335090+3039357",
+      "IRAS 01310+3024",
+      "MCG +05-04-069",
+      "PGC 005818",
+      "UGC 01117"
+    ],
+    "dso-ngc0628": [
+      "NGC0628",
+      "2MASX J01364177+1547004",
+      "IRAS 01340+1532",
+      "MCG +03-05-011",
+      "PGC 005974",
+      "UGC 01149"
+    ],
+    "dso-ngc0650": [
+      "NGC0650",
+      "Barbell Nebula",
+      "Cork Nebula",
+      "Little Dumbbell Nebula",
+      "2MASX J01421808+5134243",
+      "IRAS 01391+5119",
+      "PN G130.9-10.5"
+    ],
+    "dso-ngc1039": [
+      "NGC1039",
+      "MWSC 0223"
+    ],
+    "dso-ngc1068": [
+      "NGC1068",
+      "2MASX J02424077-0000478",
+      "IRAS 02401-0013",
+      "MCG +00-07-083",
+      "PGC 010266",
+      "UGC 02188"
+    ],
+    "dso-ngc1904": [
+      "NGC1904",
+      "MWSC 0528"
+    ],
+    "dso-ngc1912": [
+      "NGC1912",
+      "MWSC 0557"
+    ],
+    "dso-ngc1952": [
+      "NGC1952",
+      "Crab Nebula",
+      "IRAS 05315+2158",
+      "LBN 833"
+    ],
+    "dso-ngc1960": [
+      "NGC1960",
+      "MWSC 0594"
+    ],
+    "dso-ngc1976": [
+      "NGC1976",
+      "Great Orion Nebula",
+      "Orion Nebula",
+      "LBN 974",
+      "MWSC 0582"
+    ],
+    "dso-ngc1982": [
+      "NGC1982",
+      "Mairan's Nebula",
+      "2MASS J05353135-0516026"
+    ],
+    "dso-ngc2068": [
+      "NGC2068",
+      "MWSC 0664"
+    ],
+    "dso-ngc2099": [
+      "NGC2099",
+      "MWSC 0689"
+    ],
+    "dso-ngc2168": [
+      "NGC2168",
+      "MWSC 0754"
+    ],
+    "dso-ngc2287": [
+      "NGC2287",
+      "MWSC 0978"
+    ],
+    "dso-ngc2323": [
+      "NGC2323",
+      "MWSC 1072"
+    ],
+    "dso-ngc2422": [
+      "NGC2422",
+      "MWSC 1278"
+    ],
+    "dso-ngc2437": [
+      "NGC2437",
+      "MWSC 1313"
+    ],
+    "dso-ngc2447": [
+      "NGC2447",
+      "MWSC 1324"
+    ],
+    "dso-ngc2548": [
+      "NGC2548",
+      "MWSC 1454"
+    ],
+    "dso-ngc2632": [
+      "NGC2632",
+      "Beehive",
+      "Praesepe Cluster",
+      "MWSC 1527"
+    ],
+    "dso-ngc2682": [
+      "NGC2682",
+      "MWSC 1585"
+    ],
+    "dso-ngc3031": [
+      "NGC3031",
+      "Bode's Galaxy",
+      "2MASX J09553318+6903549",
+      "IRAS 09514+6918",
+      "MCG +12-10-010",
+      "PGC 028630",
+      "SDSS J095533.16+690355.1",
+      "UGC 05318"
+    ],
+    "dso-ngc3034": [
+      "NGC3034",
+      "Cigar Galaxy",
+      "2MASX J09555243+6940469",
+      "IRAS 09517+6954",
+      "MCG +12-10-011",
+      "PGC 028655",
+      "SDSS J095551.73+694048.6",
+      "UGC 05322"
+    ],
+    "dso-ngc3351": [
+      "NGC3351",
+      "2MASX J10435773+1142129",
+      "IRAS 10413+1158",
+      "MCG +02-28-001",
+      "PGC 032007",
+      "SDSS J104357.69+114213.6",
+      "SDSS J104357.70+114213.7",
+      "UGC 05850"
+    ],
+    "dso-ngc3368": [
+      "NGC3368",
+      "2MASX J10464574+1149117",
+      "IRAS 10441+1205",
+      "MCG +02-28-006",
+      "PGC 032192",
+      "SDSS J104645.67+114911.8",
+      "UGC 05882"
+    ],
+    "dso-ngc3379": [
+      "NGC3379",
+      "2MASX J10474959+1234538",
+      "MCG +02-28-011",
+      "PGC 032256",
+      "UGC 05902"
+    ],
+    "dso-ngc3556": [
+      "NGC3556",
+      "2MASX J11113096+5540268",
+      "IRAS 11085+5556",
+      "MCG +09-18-098",
+      "PGC 034030",
+      "SDSS J111131.06+554027.4",
+      "UGC 06225"
+    ],
+    "dso-ngc3587": [
+      "NGC3587",
+      "Owl Nebula",
+      "IRAS 11119+5517",
+      "PN G148.4+57.0",
+      "SDSS J111447.71+550108.5"
+    ],
+    "dso-ngc3623": [
+      "NGC3623",
+      "2MASX J11185595+1305319",
+      "IRAS 11163+1322",
+      "MCG +02-29-018",
+      "PGC 034612",
+      "UGC 06328"
+    ],
+    "dso-ngc3627": [
+      "NGC3627",
+      "2MASX J11201502+1259286",
+      "IRAS 11176+1315",
+      "MCG +02-29-019",
+      "PGC 034695",
+      "SDSS J112014.98+125929.4",
+      "UGC 06346"
+    ],
+    "dso-ngc3992": [
+      "NGC3992",
+      "2MASX J11573598+5322282",
+      "IRAS 11549+5339",
+      "MCG +09-20-044",
+      "PGC 037617",
+      "SDSS J115735.96+532228.9",
+      "UGC 06937"
+    ],
+    "dso-ngc4192": [
+      "NGC4192",
+      "2MASX J12134829+1454016",
+      "IRAS 12112+1510",
+      "MCG +03-31-079",
+      "PGC 039028",
+      "SDSS J121348.28+145401.6",
+      "UGC 07231"
+    ],
+    "dso-ngc4254": [
+      "NGC4254",
+      "Coma Pinwheel",
+      "Virgo Cluster Pinwheel",
+      "2MASX J12184962+1424593",
+      "IRAS 12162+1441",
+      "MCG +03-31-099",
+      "PGC 039578",
+      "SDSS J121849.60+142459.4",
+      "UGC 07345"
+    ],
+    "dso-ngc4258": [
+      "NGC4258",
+      "2MASX J12185761+4718133",
+      "MCG +08-22-104",
+      "PGC 039600",
+      "SDSS J121857.50+471814.2",
+      "UGC 07353"
+    ],
+    "dso-ngc4303": [
+      "NGC4303",
+      "2MASX J12215494+0428249",
+      "IRAS 12194+0444",
+      "MCG +01-32-022",
+      "PGC 040001",
+      "SDSS J122154.92+042825.6",
+      "UGC 07420"
+    ],
+    "dso-ngc4321": [
+      "NGC4321",
+      "2MASX J12225489+1549205",
+      "IRAS 12204+1605",
+      "MCG +03-32-015",
+      "PGC 040153",
+      "SDSS J122254.91+154920.2",
+      "UGC 07450"
+    ],
+    "dso-ngc4374": [
+      "NGC4374",
+      "2MASX J12250377+1253130",
+      "IRAS 12224+1309",
+      "MCG +02-32-034",
+      "PGC 040455",
+      "SDSS J122503.74+125312.8",
+      "UGC 07494"
+    ],
+    "dso-ngc4382": [
+      "NGC4382",
+      "2MASX J12252405+1811278",
+      "MCG +03-32-029",
+      "PGC 040515",
+      "SDSS J122524.06+181127.7",
+      "UGC 07508"
+    ],
+    "dso-ngc4406": [
+      "NGC4406",
+      "2MASX J12261181+1256454",
+      "MCG +02-32-046",
+      "PGC 040653",
+      "SDSS J122611.75+125646.3",
+      "UGC 07532"
+    ],
+    "dso-ngc4472": [
+      "NGC4472",
+      "2MASX J12294679+0800014",
+      "MCG +01-32-083",
+      "PGC 041220",
+      "SDSS J122946.76+080001.7",
+      "UGC 07629"
+    ],
+    "dso-ngc4486": [
+      "NGC4486",
+      "Virgo Galaxy",
+      "2MASX J12304942+1223279",
+      "IRAS 12282+1240",
+      "MCG +02-32-105",
+      "PGC 041361",
+      "SDSS J123049.41+122328.1",
+      "UGC 07654"
+    ],
+    "dso-ngc4501": [
+      "NGC4501",
+      "2MASX J12315921+1425134",
+      "IRAS 12294+1441",
+      "MCG +03-32-059",
+      "PGC 041517",
+      "UGC 07675"
+    ],
+    "dso-ngc4548": [
+      "NGC4548",
+      "2MASX J12352642+1429467",
+      "IRAS 12328+1446",
+      "MCG +03-32-075",
+      "PGC 041934",
+      "SDSS J123526.45+142946.8",
+      "UGC 07753"
+    ],
+    "dso-ngc4552": [
+      "NGC4552",
+      "2MASX J12353988+1233217",
+      "MCG +02-32-149",
+      "PGC 041968",
+      "SDSS J123539.80+123322.8",
+      "UGC 07760"
+    ],
+    "dso-ngc4569": [
+      "NGC4569",
+      "2MASX J12364981+1309463",
+      "IRAS 12343+1326",
+      "MCG +02-32-155",
+      "PGC 042089",
+      "SDSS J123649.79+130946.5",
+      "UGC 07786"
+    ],
+    "dso-ngc4579": [
+      "NGC4579",
+      "2MASX J12374359+1149051",
+      "IRAS 12351+1205",
+      "MCG +02-32-160",
+      "PGC 042168",
+      "SDSS J123743.52+114905.4",
+      "UGC 07796"
+    ],
+    "dso-ngc4590": [
+      "NGC4590",
+      "MWSC 2059"
+    ],
+    "dso-ngc4594": [
+      "NGC4594",
+      "Sombrero Galaxy",
+      "2MASX J12395949-1137230",
+      "IRAS 12373-1120",
+      "MCG -02-32-020",
+      "PGC 042407",
+      "UGCA 293"
+    ],
+    "dso-ngc4621": [
+      "NGC4621",
+      "2MASX J12420232+1138489",
+      "MCG +02-32-183",
+      "PGC 042628",
+      "SDSS J124202.25+113848.8",
+      "UGC 07858"
+    ],
+    "dso-ngc4649": [
+      "NGC4649",
+      "2MASS J12434000+1133099",
+      "2MASX J12434000+1133093",
+      "MCG +02-33-002",
+      "PGC 042831",
+      "SDSS J124339.97+113309.7",
+      "UGC 07898"
+    ],
+    "dso-ngc4736": [
+      "NGC4736",
+      "2MASX J12505314+4107125",
+      "IRAS 12485+4123",
+      "MCG +07-26-058",
+      "PGC 043495",
+      "UGC 07996"
+    ],
+    "dso-ngc4826": [
+      "NGC4826",
+      "Black Eye Galaxy",
+      "Evil Eye Galaxy",
+      "2MASX J12564369+2140575",
+      "IRAS 12542+2157",
+      "MCG +04-31-001",
+      "PGC 044182",
+      "UGC 08062"
+    ],
+    "dso-ngc5024": [
+      "NGC5024",
+      "MWSC 2094"
+    ],
+    "dso-ngc5055": [
+      "NGC5055",
+      "Sunflower Galaxy",
+      "2MASX J13154932+4201454",
+      "IRAS 13135+4217",
+      "MCG +07-27-054",
+      "PGC 046153",
+      "SDSS J131549.26+420145.8",
+      "UGC 08334"
+    ],
+    "dso-ngc5194": [
+      "NGC5194",
+      "Whirlpool Galaxy",
+      "2MASX J13295269+4711429",
+      "IRAS 13277+4727",
+      "MCG +08-25-012",
+      "PGC 047404",
+      "UGC 08493"
+    ],
+    "dso-ngc5236": [
+      "NGC5236",
+      "Southern Pinwheel Galaxy",
+      "2MASX J13370091-2951567",
+      "ESO 444-081",
+      "ESO-LV 444-0810",
+      "IRAS 13341-2936",
+      "MCG -05-32-050",
+      "PGC 048082",
+      "UGCA 366"
+    ],
+    "dso-ngc5272": [
+      "NGC5272",
+      "MWSC 2152"
+    ],
+    "dso-ngc5457": [
+      "NGC5457",
+      "IRAS 14013+5435",
+      "MCG +09-23-028",
+      "PGC 050063",
+      "SDSS J140312.52+542056.2",
+      "UGC 08981"
+    ],
+    "dso-ngc5904": [
+      "NGC5904",
+      "MWSC 2286"
+    ],
+    "dso-ngc6093": [
+      "NGC6093",
+      "MWSC 2376"
+    ],
+    "dso-ngc6121": [
+      "NGC6121",
+      "MWSC 2396"
+    ],
+    "dso-ngc6171": [
+      "NGC6171",
+      "MWSC 2422"
+    ],
+    "dso-ngc6205": [
+      "NGC6205",
+      "Hercules Globular Cluster",
+      "2MASX J16414163+3627407",
+      "MWSC 2445"
+    ],
+    "dso-ngc6218": [
+      "NGC6218",
+      "MWSC 2464"
+    ],
+    "dso-ngc6254": [
+      "NGC6254",
+      "MWSC 2498"
+    ],
+    "dso-ngc6266": [
+      "NGC6266",
+      "MWSC 2512"
+    ],
+    "dso-ngc6273": [
+      "NGC6273",
+      "MWSC 2519"
+    ],
+    "dso-ngc6333": [
+      "NGC6333",
+      "MWSC 2567"
+    ],
+    "dso-ngc6341": [
+      "NGC6341",
+      "MWSC 2557"
+    ],
+    "dso-ngc6402": [
+      "NGC6402",
+      "MWSC 2643"
+    ],
+    "dso-ngc6405": [
+      "NGC6405",
+      "Butterfly Cluster",
+      "MWSC 2661"
+    ],
+    "dso-ngc6475": [
+      "NGC6475",
+      "Ptolemy's Cluster",
+      "MWSC 2739"
+    ],
+    "dso-ngc6494": [
+      "NGC6494",
+      "MWSC 2757"
+    ],
+    "dso-ngc6514": [
+      "NGC6514",
+      "Trifid Nebula",
+      "LBN 27",
+      "MWSC 2789"
+    ],
+    "dso-ngc6523": [
+      "NGC6523",
+      "Lagoon Nebula",
+      "LBN 25"
+    ],
+    "dso-ngc6531": [
+      "NGC6531",
+      "MWSC 2796"
+    ],
+    "dso-ngc6611": [
+      "NGC6611",
+      "Eagle Nebula",
+      "LBN 67",
+      "MWSC 2886"
+    ],
+    "dso-ngc6613": [
+      "NGC6613",
+      "MWSC 2892"
+    ],
+    "dso-ngc6618": [
+      "NGC6618",
+      "Checkmark Nebula",
+      "Lobster Nebula",
+      "Swan Nebula",
+      "omega Nebula",
+      "LBN 60",
+      "MWSC 2896"
+    ],
+    "dso-ngc6626": [
+      "NGC6626",
+      "MWSC 2908"
+    ],
+    "dso-ngc6637": [
+      "NGC6637",
+      "MWSC 2936"
+    ],
+    "dso-ngc6656": [
+      "NGC6656",
+      "MWSC 2961"
+    ],
+    "dso-ngc6681": [
+      "NGC6681",
+      "MWSC 2981"
+    ],
+    "dso-ngc6694": [
+      "NGC6694",
+      "MWSC 2987"
+    ],
+    "dso-ngc6705": [
+      "NGC6705",
+      "Amas de l'Ecu de Sobieski",
+      "Wild Duck Cluster",
+      "MWSC 3008"
+    ],
+    "dso-ngc6715": [
+      "NGC6715",
+      "MWSC 3023"
+    ],
+    "dso-ngc6720": [
+      "NGC6720",
+      "Ring Nebula",
+      "IRAS 18517+3257",
+      "PN G063.1+13.9"
+    ],
+    "dso-ngc6779": [
+      "NGC6779",
+      "MWSC 3077"
+    ],
+    "dso-ngc6809": [
+      "NGC6809",
+      "MWSC 3150"
+    ],
+    "dso-ngc6838": [
+      "NGC6838",
+      "MWSC 3200"
+    ],
+    "dso-ngc6853": [
+      "NGC6853",
+      "Dumbbell Nebula",
+      "2MASX J19593637+2243157",
+      "PN G060.8-03.6"
+    ],
+    "dso-ngc6864": [
+      "NGC6864",
+      "2MASX J20060484-2155201",
+      "MWSC 3254"
+    ],
+    "dso-ngc6913": [
+      "NGC6913",
+      "MWSC 3329"
+    ],
+    "dso-ngc6981": [
+      "NGC6981",
+      "MWSC 3419"
+    ],
+    "dso-ngc6994": [
+      "NGC6994"
+    ],
+    "dso-ngc7078": [
+      "NGC7078",
+      "IRAS 21274+1156",
+      "MWSC 3518",
+      "PN G065.0-27.3"
+    ],
+    "dso-ngc7089": [
+      "NGC7089",
+      "MWSC 3526"
+    ],
+    "dso-ngc7092": [
+      "NGC7092",
+      "MWSC 3521"
+    ],
+    "dso-ngc7099": [
+      "NGC7099",
+      "MWSC 3543"
+    ],
+    "dso-ngc7654": [
+      "NGC7654",
+      "MWSC 3725"
+    ]
+  },
   "deepSky": [
     {
-      "id": "dso-ic0010",
-      "name": "IC0 10",
-      "designation": "IC0 10",
+      "id": "dso-b033",
+      "name": "B 33",
+      "designation": "B 33",
       "aliases": [
-        "IC0010"
+        "B033",
+        "Horsehead Nebula"
+      ],
+      "type": "DrkN",
+      "raHoursJ2000": 5.683055555555556,
+      "decDegreesJ2000": -2.4583333333333335,
+      "magnitude": null,
+      "majorArcminutes": 6.0,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-c009",
+      "name": "C 9",
+      "designation": "C 9",
+      "aliases": [
+        "C009",
+        "Cave Nebula",
+        "LBN 529",
+        "SH 2-155"
+      ],
+      "type": "HII",
+      "raHoursJ2000": 22.965,
+      "decDegreesJ2000": 62.51833333333333,
+      "magnitude": null,
+      "majorArcminutes": 50.0,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-c014",
+      "name": "C 14",
+      "designation": "C 14",
+      "aliases": [
+        "C014",
+        "Double Cluster",
+        "h & chi Persei"
+      ],
+      "type": "*Ass",
+      "raHoursJ2000": 2.345,
+      "decDegreesJ2000": 57.1375,
+      "magnitude": null,
+      "majorArcminutes": 50.0,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-c041",
+      "name": "C 41",
+      "designation": "C 41",
+      "aliases": [
+        "C041",
+        "Hyades",
+        "Cl 050",
+        "Mel 025"
+      ],
+      "type": "OCl",
+      "raHoursJ2000": 4.448333333333333,
+      "decDegreesJ2000": 15.866666666666667,
+      "magnitude": null,
+      "majorArcminutes": 329.0,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-c099",
+      "name": "C 99",
+      "designation": "C 99",
+      "aliases": [
+        "C099",
+        "Coalsack Nebula"
+      ],
+      "type": "DrkN",
+      "raHoursJ2000": 12.521944444444445,
+      "decDegreesJ2000": -63.74333333333333,
+      "magnitude": null,
+      "majorArcminutes": null,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-cl399",
+      "name": "Cl399",
+      "designation": "Cl399",
+      "aliases": [
+        "Cl399",
+        "Brocchi's Cluster",
+        "Al Sufi's Cluster",
+        "Coathanger Asterism"
+      ],
+      "type": "*Ass",
+      "raHoursJ2000": 19.423333333333336,
+      "decDegreesJ2000": 20.183333333333334,
+      "magnitude": 3.6,
+      "majorArcminutes": 70.0,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-eso056-115",
+      "name": "ESO056-115",
+      "designation": "ESO056-115",
+      "aliases": [
+        "ESO056-115",
+        "Large Magellanic Cloud",
+        "Nubecula Major",
+        "ESO-LV 0561150",
+        "IRAS 05240-6948",
+        "PGC 017223"
+      ],
+      "type": "G",
+      "raHoursJ2000": 5.392916666666667,
+      "decDegreesJ2000": -69.75611111111111,
+      "magnitude": 0.29,
+      "majorArcminutes": 646.0,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-eso097-013",
+      "name": "ESO097-013",
+      "designation": "ESO097-013",
+      "aliases": [
+        "ESO097-013",
+        "Circinus Galaxy",
+        "2MASXJ 14130990-6520204",
+        "ESO-LV 0970130",
+        "IRAS 14092-6506",
+        "PGC 050779"
+      ],
+      "type": "G",
+      "raHoursJ2000": 14.219430555555556,
+      "decDegreesJ2000": -65.33922222222222,
+      "magnitude": 10.56,
+      "majorArcminutes": 8.71,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-eso270-017",
+      "name": "ESO270-017",
+      "designation": "ESO270-017",
+      "aliases": [
+        "ESO270-017",
+        "Fourcade-Figueroa",
+        "ESO-LV 2700170",
+        "IRAS 13317-4517",
+        "MCG-07-28-004",
+        "PGC 047847"
+      ],
+      "type": "G",
+      "raHoursJ2000": 13.579805555555556,
+      "decDegreesJ2000": -45.5475,
+      "magnitude": 11.72,
+      "majorArcminutes": 11.48,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-eso351-030",
+      "name": "ESO351-030",
+      "designation": "ESO351-030",
+      "aliases": [
+        "ESO351-030",
+        "Sculptor Dwarf Elliptical",
+        "ESO-LV 3510300",
+        "MCG-06-03-015",
+        "PGC 003589"
+      ],
+      "type": "G",
+      "raHoursJ2000": 1.0025972222222221,
+      "decDegreesJ2000": -33.70902777777778,
+      "magnitude": 8.6,
+      "majorArcminutes": 15.26,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-eso356-004",
+      "name": "ESO356-004",
+      "designation": "ESO356-004",
+      "aliases": [
+        "ESO356-004",
+        "Fornax Dwarf Spheroidal",
+        "ESO-LV 3560040",
+        "MCG-06-07-001",
+        "PGC 010074",
+        "PGC 010093"
+      ],
+      "type": "G",
+      "raHoursJ2000": 2.6664805555555553,
+      "decDegreesJ2000": -34.449194444444444,
+      "magnitude": 7.4,
+      "majorArcminutes": 12.88,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-hcg079",
+      "name": "HCG 79",
+      "designation": "HCG 79",
+      "aliases": [
+        "HCG079",
+        "Seyfert's Sextet",
+        "IRAS 15570+2053"
+      ],
+      "type": "GGroup",
+      "raHoursJ2000": 15.986638888888889,
+      "decDegreesJ2000": 20.75861111111111,
+      "magnitude": null,
+      "majorArcminutes": 2.8,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-hcg092",
+      "name": "HCG 92",
+      "designation": "HCG 92",
+      "aliases": [
+        "HCG092",
+        "Stephan's Quintet",
+        "IRAS 22337+3342"
+      ],
+      "type": "GGroup",
+      "raHoursJ2000": 22.599722222222223,
+      "decDegreesJ2000": 33.958333333333336,
+      "magnitude": null,
+      "majorArcminutes": 4.4,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-ic0010",
+      "name": "IC 10",
+      "designation": "IC 10",
+      "aliases": [
+        "IC0010",
+        "2MASX J00201733+5918136",
+        "IRAS 00175+5902",
+        "IRAS 00177+5900",
+        "MCG +10-01-001",
+        "PGC 001305",
+        "UGC 00192"
       ],
       "type": "G",
       "raHoursJ2000": 0.33815,
@@ -24,10 +911,16 @@
     },
     {
       "id": "dso-ic0342",
-      "name": "IC0 342",
-      "designation": "IC0 342",
+      "name": "IC 342",
+      "designation": "IC 342",
       "aliases": [
-        "IC0342"
+        "IC0342",
+        "2MASX J03464851+6805459",
+        "C 005",
+        "IRAS 03419+6756",
+        "MCG +11-05-003",
+        "PGC 013826",
+        "UGC 02847"
       ],
       "type": "G",
       "raHoursJ2000": 3.7801388888888887,
@@ -36,11 +929,93 @@
       "majorArcminutes": 19.77
     },
     {
-      "id": "dso-ic1101",
-      "name": "IC1 101",
-      "designation": "IC1 101",
+      "id": "dso-ic0348",
+      "name": "IC 348",
+      "designation": "IC 348",
       "aliases": [
-        "IC1101"
+        "IC0348",
+        "omi Per Cloud",
+        "BD +31 0643",
+        "HIP 017465",
+        "LBN 758",
+        "MWSC 0301"
+      ],
+      "type": "Cl+N",
+      "raHoursJ2000": 3.7428305555555554,
+      "decDegreesJ2000": 32.16283333333333,
+      "magnitude": null,
+      "majorArcminutes": 10.0
+    },
+    {
+      "id": "dso-ic0349",
+      "name": "IC 349",
+      "designation": "IC 349",
+      "aliases": [
+        "IC0349",
+        "Barnard's Merope Nebula"
+      ],
+      "type": "RfN",
+      "raHoursJ2000": 3.7722527777777777,
+      "decDegreesJ2000": 23.939805555555555,
+      "magnitude": null,
+      "majorArcminutes": 25.7
+    },
+    {
+      "id": "dso-ic0405",
+      "name": "IC 405",
+      "designation": "IC 405",
+      "aliases": [
+        "IC0405",
+        "Flaming Star Nebula",
+        "C 031",
+        "LBN 795"
+      ],
+      "type": "Neb",
+      "raHoursJ2000": 5.274855555555556,
+      "decDegreesJ2000": 34.35616666666667,
+      "magnitude": null,
+      "majorArcminutes": 50.0
+    },
+    {
+      "id": "dso-ic0434",
+      "name": "IC 434",
+      "designation": "IC 434",
+      "aliases": [
+        "IC0434",
+        "Orion B",
+        "LBN 953"
+      ],
+      "type": "HII",
+      "raHoursJ2000": 5.683577777777778,
+      "decDegreesJ2000": -2.453777777777778,
+      "magnitude": null,
+      "majorArcminutes": 90.0
+    },
+    {
+      "id": "dso-ic0443",
+      "name": "IC 443",
+      "designation": "IC 443",
+      "aliases": [
+        "IC0443",
+        "Gem A",
+        "LBN 844",
+        "LEDA 2817561"
+      ],
+      "type": "SNR",
+      "raHoursJ2000": 6.277058333333334,
+      "decDegreesJ2000": 22.531666666666666,
+      "magnitude": null,
+      "majorArcminutes": 50.0
+    },
+    {
+      "id": "dso-ic1101",
+      "name": "IC 1101",
+      "designation": "IC 1101",
+      "aliases": [
+        "IC1101",
+        "2MASX J15105610+0544416",
+        "PGC 054167",
+        "UGC 09752"
       ],
       "type": "G",
       "raHoursJ2000": 15.18225,
@@ -49,11 +1024,131 @@
       "majorArcminutes": 1.2
     },
     {
-      "id": "dso-ic4651",
-      "name": "IC4 651",
-      "designation": "IC4 651",
+      "id": "dso-ic2220",
+      "name": "IC 2220",
+      "designation": "IC 2220",
       "aliases": [
-        "IC4651"
+        "IC2220",
+        "Toby Jug Nebula",
+        "ESO 124-003",
+        "HD 065750",
+        "HIP 038834",
+        "IRAS 07559-5859"
+      ],
+      "type": "RfN",
+      "raHoursJ2000": 7.947486111111111,
+      "decDegreesJ2000": -59.12577777777778,
+      "magnitude": null,
+      "majorArcminutes": 5.0
+    },
+    {
+      "id": "dso-ic2391",
+      "name": "IC 2391",
+      "designation": "IC 2391",
+      "aliases": [
+        "IC2391",
+        "omi Vel Cluster",
+        "C 085",
+        "MWSC 1529"
+      ],
+      "type": "OCl",
+      "raHoursJ2000": 8.675522222222222,
+      "decDegreesJ2000": -53.03547222222222,
+      "magnitude": 2.5,
+      "majorArcminutes": 29.1
+    },
+    {
+      "id": "dso-ic2431-ned02",
+      "name": "IC 2431 NED02",
+      "designation": "IC 2431 NED02",
+      "aliases": [
+        "IC2431 NED02",
+        "Browning",
+        "IRAS 09018+1447",
+        "MCG +03-23-030 NED02",
+        "PGC 025476",
+        "UGC 04756 NED02"
+      ],
+      "type": "G",
+      "raHoursJ2000": 9.07631111111111,
+      "decDegreesJ2000": 14.595777777777778,
+      "magnitude": 14.04,
+      "majorArcminutes": 0.6
+    },
+    {
+      "id": "dso-ic2574",
+      "name": "IC 2574",
+      "designation": "IC 2574",
+      "aliases": [
+        "IC2574",
+        "Coddington's Nebula",
+        "2MASX J10282348+6824437",
+        "MCG +12-10-038",
+        "PGC 030819",
+        "UGC 05666"
+      ],
+      "type": "G",
+      "raHoursJ2000": 10.473188888888888,
+      "decDegreesJ2000": 68.41213888888889,
+      "magnitude": 10.46,
+      "majorArcminutes": 12.91
+    },
+    {
+      "id": "dso-ic2602",
+      "name": "IC 2602",
+      "designation": "IC 2602",
+      "aliases": [
+        "IC2602",
+        "tet Car Cluster",
+        "C 102",
+        "MWSC 1841"
+      ],
+      "type": "OCl",
+      "raHoursJ2000": 10.715963888888888,
+      "decDegreesJ2000": -64.39419444444445,
+      "magnitude": null,
+      "majorArcminutes": 48.0
+    },
+    {
+      "id": "dso-ic2944",
+      "name": "IC 2944",
+      "designation": "IC 2944",
+      "aliases": [
+        "IC2944",
+        "lam Cen Nebula",
+        "C 100",
+        "HD 100841",
+        "HIP 056561",
+        "MWSC 1957"
+      ],
+      "type": "Cl+N",
+      "raHoursJ2000": 11.596369444444445,
+      "decDegreesJ2000": -63.01983333333333,
+      "magnitude": null,
+      "majorArcminutes": 7.2
+    },
+    {
+      "id": "dso-ic4604",
+      "name": "IC 4604",
+      "designation": "IC 4604",
+      "aliases": [
+        "IC4604",
+        "rho Oph Nebula",
+        "LBN 1111"
+      ],
+      "type": "Neb",
+      "raHoursJ2000": 16.425325,
+      "decDegreesJ2000": -23.436583333333335,
+      "magnitude": null,
+      "majorArcminutes": 60.0
+    },
+    {
+      "id": "dso-ic4651",
+      "name": "IC 4651",
+      "designation": "IC 4651",
+      "aliases": [
+        "IC4651",
+        "MWSC 2590"
       ],
       "type": "OCl",
       "raHoursJ2000": 17.413649999999997,
@@ -62,11 +1157,132 @@
       "majorArcminutes": 9.6
     },
     {
+      "id": "dso-ic4703",
+      "name": "IC 4703",
+      "designation": "IC 4703",
+      "aliases": [
+        "IC4703",
+        "Eagle Nebula",
+        "Star Queen"
+      ],
+      "type": "Neb",
+      "raHoursJ2000": 18.315616666666667,
+      "decDegreesJ2000": -13.84538888888889,
+      "magnitude": 6.0,
+      "majorArcminutes": 5.05
+    },
+    {
+      "id": "dso-ic5070",
+      "name": "IC 5070",
+      "designation": "IC 5070",
+      "aliases": [
+        "IC5070",
+        "Pelican Nebula",
+        "LBN 350"
+      ],
+      "type": "HII",
+      "raHoursJ2000": 20.8502,
+      "decDegreesJ2000": 44.4015,
+      "magnitude": null,
+      "majorArcminutes": 60.0
+    },
+    {
+      "id": "dso-ic5146",
+      "name": "IC 5146",
+      "designation": "IC 5146",
+      "aliases": [
+        "IC5146",
+        "Cocoon Nebula",
+        "C 019",
+        "LBN 424",
+        "MWSC 3571"
+      ],
+      "type": "Cl+N",
+      "raHoursJ2000": 21.89132222222222,
+      "decDegreesJ2000": 47.26691666666667,
+      "magnitude": 7.2,
+      "majorArcminutes": 10.0
+    },
+    {
+      "id": "dso-m040",
+      "name": "M40",
+      "designation": "M040",
+      "aliases": [
+        "M040",
+        "WDS J12222+5805AB",
+        "M 40",
+        "Messier 40"
+      ],
+      "type": "**",
+      "raHoursJ2000": 12.37113888888889,
+      "decDegreesJ2000": 58.08444444444444,
+      "magnitude": 8.0,
+      "majorArcminutes": null,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-mel022",
+      "name": "M45",
+      "designation": "Melotte 22",
+      "aliases": [
+        "Mel022",
+        "Pleiades",
+        "MWSC 0305",
+        "M 45",
+        "Messier 45"
+      ],
+      "type": "OCl",
+      "raHoursJ2000": 3.7912777777777777,
+      "decDegreesJ2000": 24.10527777777778,
+      "magnitude": 1.2,
+      "majorArcminutes": 150.0,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-mel111",
+      "name": "Melotte 111",
+      "designation": "Melotte 111",
+      "aliases": [
+        "Mel111",
+        "Coma Star Cluster"
+      ],
+      "type": "OCl",
+      "raHoursJ2000": 12.418333333333333,
+      "decDegreesJ2000": 26.1,
+      "magnitude": null,
+      "majorArcminutes": 253.5,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-ngc0040",
+      "name": "NGC 40",
+      "designation": "NGC 40",
+      "aliases": [
+        "NGC0040",
+        "Bow-Tie nebula",
+        "C 002",
+        "IRAS 00102+7214",
+        "PN G120.0+09.8"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 0.21695277777777777,
+      "decDegreesJ2000": 72.52194444444444,
+      "magnitude": 11.89,
+      "majorArcminutes": 0.8
+    },
+    {
       "id": "dso-ngc0055",
       "name": "NGC 55",
       "designation": "NGC 55",
       "aliases": [
-        "NGC0055"
+        "NGC0055",
+        "2MASX J00145360-3911478",
+        "C 072",
+        "ESO 293-050",
+        "ESO-LV 293-0500",
+        "IRAS 00125-3928",
+        "MCG -07-01-013",
+        "PGC 001014"
       ],
       "type": "G",
       "raHoursJ2000": 0.24822222222222223,
@@ -75,13 +1291,38 @@
       "majorArcminutes": 29.85
     },
     {
+      "id": "dso-ngc0104",
+      "name": "NGC 104",
+      "designation": "NGC 104",
+      "aliases": [
+        "NGC0104",
+        "47 Tuc Cluster",
+        "2MASX J00240535-7204531",
+        "C 106",
+        "MWSC 0038"
+      ],
+      "type": "GCl",
+      "raHoursJ2000": 0.4014888888888889,
+      "decDegreesJ2000": -72.08144444444444,
+      "magnitude": 4.09,
+      "majorArcminutes": 31.8
+    },
+    {
       "id": "dso-ngc0253",
       "name": "NGC 253",
       "designation": "NGC 253",
       "aliases": [
         "NGC0253",
         "Sculptor Filament",
-        "Silver Coin"
+        "Silver Coin",
+        "2MASX J00473313-2517196",
+        "C 065",
+        "ESO 474-029",
+        "ESO-LV 474-0290",
+        "IRAS 00450-2533",
+        "MCG -04-03-009",
+        "PGC 002789",
+        "UGCA 013"
       ],
       "type": "G",
       "raHoursJ2000": 0.7925333333333333,
@@ -90,11 +1331,34 @@
       "majorArcminutes": 26.79
     },
     {
+      "id": "dso-ngc0292",
+      "name": "NGC 292",
+      "designation": "NGC 292",
+      "aliases": [
+        "NGC0292",
+        "Small Magellanic Cloud",
+        "ESO 029-021",
+        "PGC 003085"
+      ],
+      "type": "G",
+      "raHoursJ2000": 0.8791055555555556,
+      "decDegreesJ2000": -72.8286111111111,
+      "magnitude": 2.3,
+      "majorArcminutes": 299.92
+    },
+    {
       "id": "dso-ngc0300",
       "name": "NGC 300",
       "designation": "NGC 300",
       "aliases": [
-        "NGC0300"
+        "NGC0300",
+        "2MASX J00545347-3741037",
+        "C 070",
+        "ESO 295-020",
+        "ESO-LV 295-0200",
+        "IRAS 00525-3757",
+        "MCG -06-03-005",
+        "PGC 003238"
       ],
       "type": "G",
       "raHoursJ2000": 0.9148555555555555,
@@ -107,7 +1371,11 @@
       "name": "NGC 404",
       "designation": "NGC 404",
       "aliases": [
-        "NGC0404"
+        "NGC0404",
+        "IRAS 01066+3527",
+        "MCG +06-03-018",
+        "PGC 004126",
+        "UGC 00718"
       ],
       "type": "G",
       "raHoursJ2000": 1.1575055555555556,
@@ -116,11 +1384,63 @@
       "majorArcminutes": 3.4
     },
     {
+      "id": "dso-ngc0457",
+      "name": "NGC 457",
+      "designation": "NGC 457",
+      "aliases": [
+        "NGC0457",
+        "Owl Cluster",
+        "C 013",
+        "MWSC 0114"
+      ],
+      "type": "OCl",
+      "raHoursJ2000": 1.325736111111111,
+      "decDegreesJ2000": 58.29069444444444,
+      "magnitude": 6.4,
+      "majorArcminutes": 7.8
+    },
+    {
+      "id": "dso-ngc0869",
+      "name": "NGC 869",
+      "designation": "NGC 869",
+      "aliases": [
+        "NGC0869",
+        "h Persei Cluster",
+        "MWSC 0175"
+      ],
+      "type": "OCl",
+      "raHoursJ2000": 2.3162666666666665,
+      "decDegreesJ2000": 57.11725,
+      "magnitude": 3.7,
+      "majorArcminutes": 14.4
+    },
+    {
+      "id": "dso-ngc0884",
+      "name": "NGC 884",
+      "designation": "NGC 884",
+      "aliases": [
+        "NGC0884",
+        "chi Persei Cluster",
+        "MWSC 0184"
+      ],
+      "type": "OCl",
+      "raHoursJ2000": 2.375583333333333,
+      "decDegreesJ2000": 57.14411111111111,
+      "magnitude": 3.8,
+      "majorArcminutes": 10.5
+    },
+    {
       "id": "dso-ngc0891",
       "name": "NGC 891",
       "designation": "NGC 891",
       "aliases": [
-        "NGC0891"
+        "NGC0891",
+        "2MASX J02223290+4220539",
+        "C 023",
+        "IRAS 02193+4207",
+        "MCG +07-05-046",
+        "PGC 009031",
+        "UGC 01831"
       ],
       "type": "G",
       "raHoursJ2000": 2.3759472222222224,
@@ -133,7 +1453,11 @@
       "name": "NGC 1023",
       "designation": "NGC 1023",
       "aliases": [
-        "NGC1023"
+        "NGC1023",
+        "2MASX J02402401+3903477",
+        "MCG +06-06-073",
+        "PGC 010123",
+        "UGC 02154"
       ],
       "type": "G",
       "raHoursJ2000": 2.673336111111111,
@@ -142,11 +1466,36 @@
       "majorArcminutes": 7.4
     },
     {
+      "id": "dso-ngc1049",
+      "name": "NGC 1049",
+      "designation": "NGC 1049",
+      "aliases": [
+        "NGC1049",
+        "Fornax Dwarf Cluster 3",
+        "2MASX J02394816-3415285",
+        "ESO 356-003",
+        "MCG -06-06-017"
+      ],
+      "type": "GCl",
+      "raHoursJ2000": 2.6633722222222223,
+      "decDegreesJ2000": -34.25825,
+      "magnitude": null,
+      "majorArcminutes": 1.2
+    },
+    {
       "id": "dso-ngc1097",
       "name": "NGC 1097",
       "designation": "NGC 1097",
       "aliases": [
-        "NGC1097"
+        "NGC1097",
+        "2MASX J02461905-3016296",
+        "C 067",
+        "ESO 416-020",
+        "ESO-LV 416-0200",
+        "IRAS 02441-3029",
+        "MCG -05-07-024",
+        "PGC 010488",
+        "UGCA 041"
       ],
       "type": "G",
       "raHoursJ2000": 2.771958333333333,
@@ -159,7 +1508,13 @@
       "name": "NGC 1232",
       "designation": "NGC 1232",
       "aliases": [
-        "NGC1232"
+        "NGC1232",
+        "2MASX J03094551-2034454",
+        "ESO 547-014",
+        "ESO-LV 547-0140",
+        "IRAS 03074-2045",
+        "MCG -04-08-032",
+        "PGC 011819"
       ],
       "type": "G",
       "raHoursJ2000": 3.1626416666666666,
@@ -168,11 +1523,39 @@
       "majorArcminutes": 6.79
     },
     {
+      "id": "dso-ngc1275",
+      "name": "NGC 1275",
+      "designation": "NGC 1275",
+      "aliases": [
+        "NGC1275",
+        "Perseus A",
+        "2MASX J03194823+4130420",
+        "C 024",
+        "IRAS 03164+4119",
+        "MCG +07-07-063",
+        "PGC 012429",
+        "SDSS J031948.15+413042.1",
+        "UGC 02669"
+      ],
+      "type": "G",
+      "raHoursJ2000": 3.3300444444444444,
+      "decDegreesJ2000": 41.511694444444444,
+      "magnitude": 12.24,
+      "majorArcminutes": 2.16
+    },
+    {
       "id": "dso-ngc1300",
       "name": "NGC 1300",
       "designation": "NGC 1300",
       "aliases": [
-        "NGC1300"
+        "NGC1300",
+        "2MASX J03194107-1924408",
+        "ESO 547-031",
+        "ESO-LV 547-0310",
+        "IRAS 03174-1935",
+        "MCG -03-09-018",
+        "PGC 012412",
+        "UGCA 066"
       ],
       "type": "G",
       "raHoursJ2000": 3.3280777777777777,
@@ -186,7 +1569,13 @@
       "designation": "NGC 1316",
       "aliases": [
         "NGC1316",
-        "Fornax A"
+        "Fornax A",
+        "2MASX J03224178-3712295",
+        "ESO 357-022",
+        "ESO-LV 357-0220",
+        "IRAS 03208-3723",
+        "MCG -06-08-005",
+        "PGC 012651"
       ],
       "type": "G",
       "raHoursJ2000": 3.3782555555555556,
@@ -195,11 +1584,37 @@
       "majorArcminutes": 13.46
     },
     {
+      "id": "dso-ngc1317",
+      "name": "NGC 1317",
+      "designation": "NGC 1317",
+      "aliases": [
+        "NGC1317",
+        "Fornax B",
+        "2MASX J03224428-3706136",
+        "ESO 357-023",
+        "ESO-LV 357-0230",
+        "IRAS 03208-3716",
+        "MCG -06-08-006",
+        "PGC 012653"
+      ],
+      "type": "G",
+      "raHoursJ2000": 3.3789694444444445,
+      "decDegreesJ2000": -37.10369444444444,
+      "magnitude": 10.88,
+      "majorArcminutes": 3.1
+    },
+    {
       "id": "dso-ngc1365",
       "name": "NGC 1365",
       "designation": "NGC 1365",
       "aliases": [
-        "NGC1365"
+        "NGC1365",
+        "2MASX J03333645-3608263",
+        "ESO 358-017",
+        "ESO-LV 358-0170",
+        "IRAS 03317-3618",
+        "MCG -06-08-026",
+        "PGC 013179"
       ],
       "type": "G",
       "raHoursJ2000": 3.5601027777777774,
@@ -212,7 +1627,12 @@
       "name": "NGC 1399",
       "designation": "NGC 1399",
       "aliases": [
-        "NGC1399"
+        "NGC1399",
+        "2MASX J03382908-3527026",
+        "ESO 358-045",
+        "ESO-LV 358-0450",
+        "MCG -06-09-012",
+        "PGC 013418"
       ],
       "type": "G",
       "raHoursJ2000": 3.6413972222222224,
@@ -225,7 +1645,12 @@
       "name": "NGC 1404",
       "designation": "NGC 1404",
       "aliases": [
-        "NGC1404"
+        "NGC1404",
+        "2MASX J03385191-3535398",
+        "ESO 358-046",
+        "ESO-LV 358-0460",
+        "MCG -06-09-013",
+        "PGC 013433"
       ],
       "type": "G",
       "raHoursJ2000": 3.6477555555555554,
@@ -234,11 +1659,65 @@
       "majorArcminutes": 5.01
     },
     {
+      "id": "dso-ngc1432",
+      "name": "NGC 1432",
+      "designation": "NGC 1432",
+      "aliases": [
+        "NGC1432",
+        "Maia Nebula",
+        "BD +23 0516",
+        "HD 023408",
+        "HIP 017573",
+        "LBN 771"
+      ],
+      "type": "HII",
+      "raHoursJ2000": 3.763775,
+      "decDegreesJ2000": 24.36786111111111,
+      "magnitude": null,
+      "majorArcminutes": 60.0
+    },
+    {
+      "id": "dso-ngc1435",
+      "name": "NGC 1435",
+      "designation": "NGC 1435",
+      "aliases": [
+        "NGC1435",
+        "Merope Nebula"
+      ],
+      "type": "Neb",
+      "raHoursJ2000": 3.7694694444444443,
+      "decDegreesJ2000": 23.764972222222223,
+      "magnitude": null,
+      "majorArcminutes": 30.0
+    },
+    {
+      "id": "dso-ngc1499",
+      "name": "NGC 1499",
+      "designation": "NGC 1499",
+      "aliases": [
+        "NGC1499",
+        "California Nebula",
+        "LBN 756"
+      ],
+      "type": "Neb",
+      "raHoursJ2000": 4.054005555555555,
+      "decDegreesJ2000": 36.367472222222226,
+      "magnitude": null,
+      "majorArcminutes": 160.0
+    },
+    {
       "id": "dso-ngc1512",
       "name": "NGC 1512",
       "designation": "NGC 1512",
       "aliases": [
-        "NGC1512"
+        "NGC1512",
+        "2MASS J04035419-4320552",
+        "2MASX J04035428-4320558",
+        "ESO 250-004",
+        "ESO-LV 250-0040",
+        "IRAS 04022-4329",
+        "MCG -07-09-007",
+        "PGC 014391"
       ],
       "type": "G",
       "raHoursJ2000": 4.065077777777778,
@@ -247,11 +1726,34 @@
       "majorArcminutes": 8.43
     },
     {
+      "id": "dso-ngc1555",
+      "name": "NGC 1555",
+      "designation": "NGC 1555",
+      "aliases": [
+        "NGC1555",
+        "Hind's Nebula",
+        "Hind's Variable Nebula",
+        "BD +19 0706",
+        "HIP 020390",
+        "IRAS 04190+1924"
+      ],
+      "type": "RfN",
+      "raHoursJ2000": 4.366508333333333,
+      "decDegreesJ2000": 19.53516666666667,
+      "magnitude": null,
+      "majorArcminutes": 1.82
+    },
+    {
       "id": "dso-ngc1566",
       "name": "NGC 1566",
       "designation": "NGC 1566",
       "aliases": [
-        "NGC1566"
+        "NGC1566",
+        "2MASX J04200041-5456161",
+        "ESO 157-020",
+        "ESO-LV 157-0200",
+        "IRAS 04189-5503",
+        "PGC 014897"
       ],
       "type": "G",
       "raHoursJ2000": 4.33345,
@@ -264,7 +1766,12 @@
       "name": "NGC 1672",
       "designation": "NGC 1672",
       "aliases": [
-        "NGC1672"
+        "NGC1672",
+        "2MASX J04454255-5914506",
+        "ESO 118-043",
+        "ESO-LV 118-0430",
+        "IRAS 04449-5920",
+        "PGC 015941"
       ],
       "type": "G",
       "raHoursJ2000": 4.761805555555555,
@@ -277,7 +1784,12 @@
       "name": "NGC 1705",
       "designation": "NGC 1705",
       "aliases": [
-        "NGC1705"
+        "NGC1705",
+        "2MASX J04541350-5321398",
+        "ESO 158-013",
+        "ESO-LV 158-0130",
+        "IRAS 04531-5326",
+        "PGC 016282"
       ],
       "type": "G",
       "raHoursJ2000": 4.9037500000000005,
@@ -286,11 +1798,245 @@
       "majorArcminutes": 1.87
     },
     {
+      "id": "dso-ngc1909",
+      "name": "NGC 1909",
+      "designation": "NGC 1909",
+      "aliases": [
+        "NGC1909",
+        "the Witch Head Nebula",
+        "LBN 959"
+      ],
+      "type": "RfN",
+      "raHoursJ2000": 5.082066666666666,
+      "decDegreesJ2000": -7.265638888888889,
+      "magnitude": null,
+      "majorArcminutes": 180.0
+    },
+    {
+      "id": "dso-ngc1977",
+      "name": "NGC 1977",
+      "designation": "NGC 1977",
+      "aliases": [
+        "NGC1977",
+        "the Running Man Nebula",
+        "MWSC 0587"
+      ],
+      "type": "Cl+N",
+      "raHoursJ2000": 5.587722222222222,
+      "decDegreesJ2000": -4.844333333333333,
+      "magnitude": null,
+      "majorArcminutes": 10.2
+    },
+    {
+      "id": "dso-ngc1980",
+      "name": "NGC 1980",
+      "designation": "NGC 1980",
+      "aliases": [
+        "NGC1980",
+        "Lower Sword",
+        "LBN 977",
+        "MWSC 0586"
+      ],
+      "type": "Cl+N",
+      "raHoursJ2000": 5.590552777777777,
+      "decDegreesJ2000": -5.909888888888889,
+      "magnitude": 2.5,
+      "majorArcminutes": 9.3
+    },
+    {
+      "id": "dso-ngc1981",
+      "name": "NGC 1981",
+      "designation": "NGC 1981",
+      "aliases": [
+        "NGC1981",
+        "Upper Sword",
+        "MWSC 0579"
+      ],
+      "type": "Cl+N",
+      "raHoursJ2000": 5.585997222222222,
+      "decDegreesJ2000": -4.425055555555556,
+      "magnitude": 4.2,
+      "majorArcminutes": 9.0
+    },
+    {
+      "id": "dso-ngc2024",
+      "name": "NGC 2024",
+      "designation": "NGC 2024",
+      "aliases": [
+        "NGC2024",
+        "Flame Nebula"
+      ],
+      "type": "Neb",
+      "raHoursJ2000": 5.6951583333333335,
+      "decDegreesJ2000": -1.856277777777778,
+      "magnitude": null,
+      "majorArcminutes": 30.0
+    },
+    {
+      "id": "dso-ngc2070",
+      "name": "NGC 2070",
+      "designation": "NGC 2070",
+      "aliases": [
+        "NGC2070",
+        "30 Dor Cluster",
+        "Tarantula Nebula",
+        "C 103"
+      ],
+      "type": "HII",
+      "raHoursJ2000": 5.645099999999999,
+      "decDegreesJ2000": -69.10088888888889,
+      "magnitude": 7.25,
+      "majorArcminutes": 16.0
+    },
+    {
+      "id": "dso-ngc2174",
+      "name": "NGC 2174",
+      "designation": "NGC 2174",
+      "aliases": [
+        "NGC2174",
+        "Monkey Head Nebula"
+      ],
+      "type": "Neb",
+      "raHoursJ2000": 6.156561111111111,
+      "decDegreesJ2000": 20.65958333333333,
+      "magnitude": null,
+      "majorArcminutes": 40.0
+    },
+    {
+      "id": "dso-ngc2237",
+      "name": "NGC 2237",
+      "designation": "NGC 2237",
+      "aliases": [
+        "NGC2237",
+        "Rosette A"
+      ],
+      "type": "Neb",
+      "raHoursJ2000": 6.515169444444444,
+      "decDegreesJ2000": 5.049166666666666,
+      "magnitude": null,
+      "majorArcminutes": 80.0
+    },
+    {
+      "id": "dso-ngc2238",
+      "name": "NGC 2238",
+      "designation": "NGC 2238",
+      "aliases": [
+        "NGC2238",
+        "Rosette Nebula",
+        "C 049",
+        "LBN 948"
+      ],
+      "type": "HII",
+      "raHoursJ2000": 6.511213888888889,
+      "decDegreesJ2000": 5.013055555555556,
+      "magnitude": null,
+      "majorArcminutes": 80.0
+    },
+    {
+      "id": "dso-ngc2246",
+      "name": "NGC 2246",
+      "designation": "NGC 2246",
+      "aliases": [
+        "NGC2246",
+        "Rosette B"
+      ],
+      "type": "Neb",
+      "raHoursJ2000": 6.542722222222222,
+      "decDegreesJ2000": 5.128277777777777,
+      "magnitude": null,
+      "majorArcminutes": 10.0
+    },
+    {
+      "id": "dso-ngc2261",
+      "name": "NGC 2261",
+      "designation": "NGC 2261",
+      "aliases": [
+        "NGC2261",
+        "Hubble's Nebula",
+        "C 046",
+        "LBN 920"
+      ],
+      "type": "RfN",
+      "raHoursJ2000": 6.652641666666667,
+      "decDegreesJ2000": 8.744333333333332,
+      "magnitude": 11.85,
+      "majorArcminutes": 2.0
+    },
+    {
+      "id": "dso-ngc2264",
+      "name": "NGC 2264",
+      "designation": "NGC 2264",
+      "aliases": [
+        "NGC2264",
+        "Christmas Tree Cluster",
+        "LBN 911",
+        "MWSC 0954"
+      ],
+      "type": "Cl+N",
+      "raHoursJ2000": 6.682847222222223,
+      "decDegreesJ2000": 9.895472222222221,
+      "magnitude": 3.9,
+      "majorArcminutes": 11.4
+    },
+    {
+      "id": "dso-ngc2301",
+      "name": "NGC 2301",
+      "designation": "NGC 2301",
+      "aliases": [
+        "NGC2301",
+        "Great Bird Cluster",
+        "MWSC 1000"
+      ],
+      "type": "OCl",
+      "raHoursJ2000": 6.862583333333333,
+      "decDegreesJ2000": 0.45919444444444446,
+      "magnitude": 6.0,
+      "majorArcminutes": 10.2
+    },
+    {
+      "id": "dso-ngc2360",
+      "name": "NGC 2360",
+      "designation": "NGC 2360",
+      "aliases": [
+        "NGC2360",
+        "Caroline's Cluster",
+        "C 058",
+        "MWSC 1165"
+      ],
+      "type": "OCl",
+      "raHoursJ2000": 7.295311111111111,
+      "decDegreesJ2000": -15.641305555555554,
+      "magnitude": 7.2,
+      "majorArcminutes": 9.0
+    },
+    {
+      "id": "dso-ngc2392",
+      "name": "NGC 2392",
+      "designation": "NGC 2392",
+      "aliases": [
+        "NGC2392",
+        "Eskimo Nebula",
+        "C 039",
+        "IRAS 07262+2100",
+        "PN G197.8+17.3"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 7.486322222222222,
+      "decDegreesJ2000": 20.91183333333333,
+      "magnitude": 9.61,
+      "majorArcminutes": 0.86
+    },
+    {
       "id": "dso-ngc2442",
       "name": "NGC 2442",
       "designation": "NGC 2442",
       "aliases": [
-        "NGC2442"
+        "NGC2442",
+        "2MASX J07362384-6931509",
+        "ESO 059-008",
+        "ESO-LV 59-0080",
+        "IRAS 07365-6924",
+        "PGC 021373"
       ],
       "type": "G",
       "raHoursJ2000": 7.606622222222222,
@@ -299,11 +2045,56 @@
       "majorArcminutes": 4.68
     },
     {
+      "id": "dso-ngc2537",
+      "name": "NGC 2537",
+      "designation": "NGC 2537",
+      "aliases": [
+        "NGC2537",
+        "Bear Claw Nebula",
+        "Bear-Paw Galaxy",
+        "2MASX J08131464+4559232",
+        "IRAS 08096+4608",
+        "MCG +08-15-050",
+        "PGC 023040",
+        "SDSS J081314.72+455921.9",
+        "UGC 04274"
+      ],
+      "type": "G",
+      "raHoursJ2000": 8.220733333333333,
+      "decDegreesJ2000": 45.989805555555556,
+      "magnitude": 11.71,
+      "majorArcminutes": 2.07
+    },
+    {
+      "id": "dso-ngc2573",
+      "name": "NGC 2573",
+      "designation": "NGC 2573",
+      "aliases": [
+        "NGC2573",
+        "Polarissima Australis",
+        "2MASX J01413509-8920041",
+        "ESO 001-001",
+        "ESO-LV 1-0010",
+        "IRAS 02425-8934",
+        "PGC 006249"
+      ],
+      "type": "G",
+      "raHoursJ2000": 1.6937027777777778,
+      "decDegreesJ2000": -89.33452777777778,
+      "magnitude": 13.53,
+      "majorArcminutes": 1.92
+    },
+    {
       "id": "dso-ngc2683",
       "name": "NGC 2683",
       "designation": "NGC 2683",
       "aliases": [
-        "NGC2683"
+        "NGC2683",
+        "2MASX J08524134+3325184",
+        "IRAS 08495+3336",
+        "MCG +06-20-011",
+        "PGC 024930",
+        "UGC 04641"
       ],
       "type": "G",
       "raHoursJ2000": 8.878147222222223,
@@ -312,11 +2103,50 @@
       "majorArcminutes": 9.48
     },
     {
+      "id": "dso-ngc2685",
+      "name": "NGC 2685",
+      "designation": "NGC 2685",
+      "aliases": [
+        "NGC2685",
+        "Helix Galaxy",
+        "2MASX J08553474+5844038",
+        "MCG +10-13-039",
+        "PGC 025065",
+        "SDSS J085534.71+584403.8",
+        "UGC 04666"
+      ],
+      "type": "G",
+      "raHoursJ2000": 8.926308333333333,
+      "decDegreesJ2000": 58.73438888888889,
+      "magnitude": 11.35,
+      "majorArcminutes": 4.33
+    },
+    {
+      "id": "dso-ngc2736",
+      "name": "NGC 2736",
+      "designation": "NGC 2736",
+      "aliases": [
+        "NGC2736",
+        "Pencil Nebula"
+      ],
+      "type": "HII",
+      "raHoursJ2000": 9.004705555555555,
+      "decDegreesJ2000": -45.948055555555555,
+      "magnitude": null,
+      "majorArcminutes": 30.0
+    },
+    {
       "id": "dso-ngc2841",
       "name": "NGC 2841",
       "designation": "NGC 2841",
       "aliases": [
-        "NGC2841"
+        "NGC2841",
+        "2MASX J09220265+5058353",
+        "IRAS 09185+5111",
+        "MCG +09-16-005",
+        "PGC 026512",
+        "SDSS J092202.66+505835.7",
+        "UGC 04966"
       ],
       "type": "G",
       "raHoursJ2000": 9.367397222222223,
@@ -329,7 +2159,12 @@
       "name": "NGC 2903",
       "designation": "NGC 2903",
       "aliases": [
-        "NGC2903"
+        "NGC2903",
+        "2MASX J09321011+2130029",
+        "IRAS 09293+2143",
+        "MCG +04-23-009",
+        "PGC 027077",
+        "UGC 05079"
       ],
       "type": "G",
       "raHoursJ2000": 9.536141666666667,
@@ -342,7 +2177,13 @@
       "name": "NGC 2997",
       "designation": "NGC 2997",
       "aliases": [
-        "NGC2997"
+        "NGC2997",
+        "2MASX J09453879-3111279",
+        "ESO 434-035",
+        "ESO-LV 434-0350",
+        "MCG -05-23-012",
+        "PGC 027978",
+        "UGCA 181"
       ],
       "type": "G",
       "raHoursJ2000": 9.760775,
@@ -355,7 +2196,13 @@
       "name": "NGC 3079",
       "designation": "NGC 3079",
       "aliases": [
-        "NGC3079"
+        "NGC3079",
+        "2MASX J10015792+5540480",
+        "IRAS 09585+5555",
+        "MCG +09-17-010",
+        "PGC 029050",
+        "SDSS J100157.94+554047.8",
+        "UGC 05387"
       ],
       "type": "G",
       "raHoursJ2000": 10.032722222222223,
@@ -369,7 +2216,12 @@
       "designation": "NGC 3115",
       "aliases": [
         "NGC3115",
-        "Spindle Galaxy"
+        "Spindle Galaxy",
+        "2MASX J10051397-0743068",
+        "C 053",
+        "MCG -01-26-018",
+        "PGC 029265",
+        "UGCA 199"
       ],
       "type": "G",
       "raHoursJ2000": 10.087216666666666,
@@ -378,11 +2230,36 @@
       "majorArcminutes": 7.1
     },
     {
+      "id": "dso-ngc3132",
+      "name": "NGC 3132",
+      "designation": "NGC 3132",
+      "aliases": [
+        "NGC3132",
+        "Eight-Burst Nebula",
+        "C 074",
+        "ESO 316-027",
+        "IRAS 10049-4011",
+        "PN G272.1+12.3"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 10.117147222222222,
+      "decDegreesJ2000": -40.43658333333333,
+      "magnitude": 9.2,
+      "majorArcminutes": 0.5
+    },
+    {
       "id": "dso-ngc3169",
       "name": "NGC 3169",
       "designation": "NGC 3169",
       "aliases": [
-        "NGC3169"
+        "NGC3169",
+        "2MASX J10141509+0327580",
+        "IRAS 10116+0342",
+        "MCG +01-26-026",
+        "PGC 029855",
+        "SDSS J101414.21+032802.6",
+        "SDSS J101415.04+032758.0",
+        "UGC 05525"
       ],
       "type": "G",
       "raHoursJ2000": 10.237513888888888,
@@ -391,11 +2268,34 @@
       "majorArcminutes": 4.34
     },
     {
+      "id": "dso-ngc3172",
+      "name": "NGC 3172",
+      "designation": "NGC 3172",
+      "aliases": [
+        "NGC3172",
+        "Polarissima Borealis",
+        "2MASX J11471192+8905357",
+        "MCG +15-01-011",
+        "PGC 036847"
+      ],
+      "type": "G",
+      "raHoursJ2000": 11.787222222222223,
+      "decDegreesJ2000": 89.09305555555555,
+      "magnitude": null,
+      "majorArcminutes": 1.14
+    },
+    {
       "id": "dso-ngc3227",
       "name": "NGC 3227",
       "designation": "NGC 3227",
       "aliases": [
-        "NGC3227"
+        "NGC3227",
+        "2MASX J10233060+1951538",
+        "IRAS 10207+2007",
+        "MCG +03-27-016",
+        "PGC 030445",
+        "SDSS J102330.57+195154.3",
+        "UGC 05620"
       ],
       "type": "G",
       "raHoursJ2000": 10.391827777777777,
@@ -404,11 +2304,35 @@
       "majorArcminutes": 3.98
     },
     {
+      "id": "dso-ngc3242",
+      "name": "NGC 3242",
+      "designation": "NGC 3242",
+      "aliases": [
+        "NGC3242",
+        "Jupiter's Ghost Nebula",
+        "C 059",
+        "ESO 568-005",
+        "IRAS 10223-1823",
+        "PN G261.0+32.0"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 10.4128,
+      "decDegreesJ2000": -18.642222222222223,
+      "magnitude": 7.7,
+      "majorArcminutes": 0.42
+    },
+    {
       "id": "dso-ngc3310",
       "name": "NGC 3310",
       "designation": "NGC 3310",
       "aliases": [
-        "NGC3310"
+        "NGC3310",
+        "2MASX J10384585+5330118",
+        "IRAS 10356+5345",
+        "MCG +09-18-008",
+        "PGC 031650",
+        "SDSS J103845.85+533012.1",
+        "UGC 05786"
       ],
       "type": "G",
       "raHoursJ2000": 10.646072222222221,
@@ -421,7 +2345,12 @@
       "name": "NGC 3344",
       "designation": "NGC 3344",
       "aliases": [
-        "NGC3344"
+        "NGC3344",
+        "2MASX J10433114+2455199",
+        "IRAS 10407+2511",
+        "MCG +04-25-046",
+        "PGC 031968",
+        "UGC 05840"
       ],
       "type": "G",
       "raHoursJ2000": 10.725319444444445,
@@ -430,11 +2359,32 @@
       "majorArcminutes": 6.7
     },
     {
+      "id": "dso-ngc3372",
+      "name": "NGC 3372",
+      "designation": "NGC 3372",
+      "aliases": [
+        "NGC3372",
+        "Carina Nebula",
+        "eta Car Nebula",
+        "C 092"
+      ],
+      "type": "HII",
+      "raHoursJ2000": 10.752369444444444,
+      "decDegreesJ2000": -59.86669444444445,
+      "magnitude": null,
+      "majorArcminutes": 120.0
+    },
+    {
       "id": "dso-ngc3521",
       "name": "NGC 3521",
       "designation": "NGC 3521",
       "aliases": [
-        "NGC3521"
+        "NGC3521",
+        "2MASX J11054859-0002092",
+        "IRAS 11032+0014",
+        "MCG +00-28-030",
+        "PGC 033550",
+        "UGC 06150"
       ],
       "type": "G",
       "raHoursJ2000": 11.096827777777778,
@@ -443,11 +2393,56 @@
       "majorArcminutes": 8.32
     },
     {
+      "id": "dso-ngc3532",
+      "name": "NGC 3532",
+      "designation": "NGC 3532",
+      "aliases": [
+        "NGC3532",
+        "Wishing Well Cluster",
+        "C 091",
+        "MWSC 1890"
+      ],
+      "type": "OCl",
+      "raHoursJ2000": 11.096616666666668,
+      "decDegreesJ2000": -58.7705,
+      "magnitude": 3.0,
+      "majorArcminutes": 12.0
+    },
+    {
+      "id": "dso-ngc3561",
+      "name": "NGC 3561",
+      "designation": "NGC 3561",
+      "aliases": [
+        "NGC3561",
+        "the Guitar",
+        "2MASX J11111316+2841473",
+        "IRAS 11085+2859",
+        "MCG +05-27-010",
+        "PGC 033991",
+        "SDSS J111113.18+284147.0",
+        "SDSS J111113.19+284147.0",
+        "SDSS J111113.19+284147.1",
+        "UGC 06224 NED02"
+      ],
+      "type": "G",
+      "raHoursJ2000": 11.187,
+      "decDegreesJ2000": 28.696472222222223,
+      "magnitude": 14.7,
+      "majorArcminutes": 1.71
+    },
+    {
       "id": "dso-ngc3628",
       "name": "NGC 3628",
       "designation": "NGC 3628",
       "aliases": [
-        "NGC3628"
+        "NGC3628",
+        "2MASX J11201701+1335221",
+        "IRAS 11176+1351",
+        "MCG +02-29-020",
+        "PGC 034697",
+        "SDSS J112017.01+133522.8",
+        "SDSS J112017.01+133522.9",
+        "UGC 06350"
       ],
       "type": "G",
       "raHoursJ2000": 11.338047222222222,
@@ -456,12 +2451,73 @@
       "majorArcminutes": 11.04
     },
     {
+      "id": "dso-ngc3766",
+      "name": "NGC 3766",
+      "designation": "NGC 3766",
+      "aliases": [
+        "NGC3766",
+        "Pearl Cluster",
+        "C 097",
+        "MWSC 1958"
+      ],
+      "type": "OCl",
+      "raHoursJ2000": 11.603997222222223,
+      "decDegreesJ2000": -61.60516666666667,
+      "magnitude": 5.3,
+      "majorArcminutes": 6.9
+    },
+    {
+      "id": "dso-ngc3918",
+      "name": "NGC 3918",
+      "designation": "NGC 3918",
+      "aliases": [
+        "NGC3918",
+        "Blue Planetary",
+        "ESO 170-013",
+        "IRAS 11478-5654"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 11.838319444444444,
+      "decDegreesJ2000": -57.18233333333333,
+      "magnitude": 8.1,
+      "majorArcminutes": 0.32
+    },
+    {
+      "id": "dso-ngc3928",
+      "name": "NGC 3928",
+      "designation": "NGC 3928",
+      "aliases": [
+        "NGC3928",
+        "Miniature Spiral",
+        "2MASX J11514768+4840593",
+        "IRAS 11491+4857",
+        "MCG +08-22-019",
+        "PGC 037136",
+        "SDSS J115147.62+484059.2",
+        "SDSS J115147.62+484059.3",
+        "UGC 06834"
+      ],
+      "type": "G",
+      "raHoursJ2000": 11.863227777777777,
+      "decDegreesJ2000": 48.683138888888884,
+      "magnitude": 12.48,
+      "majorArcminutes": 1.36
+    },
+    {
       "id": "dso-ngc4038",
       "name": "NGC 4038",
       "designation": "NGC 4038",
       "aliases": [
         "NGC4038",
-        "Antennae Galaxies"
+        "Antennae Galaxies",
+        "2MASS J12015301-1852034",
+        "C 060",
+        "ESO 572-047",
+        "ESO-LV 572-0470",
+        "ESO-LV 572-0481",
+        "MCG -03-31-014",
+        "PGC 037967",
+        "UGCA 264"
       ],
       "type": "G",
       "raHoursJ2000": 12.031391666666668,
@@ -475,7 +2531,15 @@
       "designation": "NGC 4039",
       "aliases": [
         "NGC4039",
-        "Antennae Galaxies"
+        "Antennae Galaxies",
+        "2MASS J12015350-1853103",
+        "C 061",
+        "ESO 572-048",
+        "ESO-LV 572-0471",
+        "ESO-LV 572-0480",
+        "MCG -03-31-015",
+        "PGC 037969",
+        "UGCA 265"
       ],
       "type": "G",
       "raHoursJ2000": 12.031530555555557,
@@ -484,11 +2548,39 @@
       "majorArcminutes": 5.36
     },
     {
+      "id": "dso-ngc4194",
+      "name": "NGC 4194",
+      "designation": "NGC 4194",
+      "aliases": [
+        "NGC4194",
+        "Medusa Galaxy Merger",
+        "2MASX J12140957+5431360",
+        "IRAS 12116+5448",
+        "MCG +09-20-119",
+        "PGC 039068",
+        "SDSS J121409.45+543136.5",
+        "SDSS J121409.46+543136.6",
+        "SDSS J121409.47+543136.6",
+        "SDSS J121409.63+543135.8",
+        "UGC 07241"
+      ],
+      "type": "G",
+      "raHoursJ2000": 12.235963888888888,
+      "decDegreesJ2000": 54.526833333333336,
+      "magnitude": 12.77,
+      "majorArcminutes": 1.64
+    },
+    {
       "id": "dso-ngc4214",
       "name": "NGC 4214",
       "designation": "NGC 4214",
       "aliases": [
-        "NGC4214"
+        "NGC4214",
+        "2MASX J12153917+3619368",
+        "IRAS 12131+3636",
+        "MCG +06-27-042",
+        "PGC 039225",
+        "UGC 07278"
       ],
       "type": "G",
       "raHoursJ2000": 12.260880555555556,
@@ -501,7 +2593,12 @@
       "name": "NGC 4244",
       "designation": "NGC 4244",
       "aliases": [
-        "NGC4244"
+        "NGC4244",
+        "2MASX J12172965+3748255",
+        "C 026",
+        "MCG +06-27-045",
+        "PGC 039422",
+        "UGC 07322"
       ],
       "type": "G",
       "raHoursJ2000": 12.291572222222221,
@@ -510,11 +2607,57 @@
       "majorArcminutes": 16.22
     },
     {
+      "id": "dso-ngc4435",
+      "name": "NGC 4435",
+      "designation": "NGC 4435",
+      "aliases": [
+        "NGC4435",
+        "Eyes",
+        "2MASX J12274050+1304444",
+        "IRAS 12251+1321",
+        "MCG +02-32-064",
+        "PGC 040898",
+        "SDSS J122740.46+130444.4",
+        "UGC 07575"
+      ],
+      "type": "G",
+      "raHoursJ2000": 12.461247222222221,
+      "decDegreesJ2000": 13.078944444444444,
+      "magnitude": 10.96,
+      "majorArcminutes": 3.03
+    },
+    {
+      "id": "dso-ngc4438",
+      "name": "NGC 4438",
+      "designation": "NGC 4438",
+      "aliases": [
+        "NGC4438",
+        "Eyes",
+        "2MASX J12274565+1300309",
+        "IRAS 12252+1317",
+        "MCG +02-32-065",
+        "PGC 040914",
+        "SDSS J122745.63+130031.7",
+        "UGC 07574"
+      ],
+      "type": "G",
+      "raHoursJ2000": 12.462663888888889,
+      "decDegreesJ2000": 13.008833333333333,
+      "magnitude": 10.92,
+      "majorArcminutes": 9.16
+    },
+    {
       "id": "dso-ngc4449",
       "name": "NGC 4449",
       "designation": "NGC 4449",
       "aliases": [
-        "NGC4449"
+        "NGC4449",
+        "2MASX J12281111+4405368",
+        "C 021",
+        "MCG +07-26-009",
+        "PGC 040973",
+        "SDSS J122811.10+440537.0",
+        "UGC 07592"
       ],
       "type": "G",
       "raHoursJ2000": 12.46975,
@@ -523,12 +2666,37 @@
       "majorArcminutes": 4.66
     },
     {
+      "id": "dso-ngc4490",
+      "name": "NGC 4490",
+      "designation": "NGC 4490",
+      "aliases": [
+        "NGC4490",
+        "Cocoon Galaxy",
+        "2MASX J12303636+4138370",
+        "IRAS 12281+4155",
+        "MCG +07-26-014",
+        "PGC 041333",
+        "UGC 07651"
+      ],
+      "type": "G",
+      "raHoursJ2000": 12.510066666666667,
+      "decDegreesJ2000": 41.64388888888889,
+      "magnitude": 9.72,
+      "majorArcminutes": 6.71
+    },
+    {
       "id": "dso-ngc4565",
       "name": "NGC 4565",
       "designation": "NGC 4565",
       "aliases": [
         "NGC4565",
-        "Needle Galaxy"
+        "Needle Galaxy",
+        "2MASX J12362080+2559146",
+        "C 038",
+        "IRAS 12338+2615",
+        "MCG +04-30-006",
+        "PGC 042038",
+        "UGC 07772"
       ],
       "type": "G",
       "raHoursJ2000": 12.605772222222221,
@@ -537,12 +2705,76 @@
       "majorArcminutes": 16.75
     },
     {
+      "id": "dso-ngc4567",
+      "name": "NGC 4567",
+      "designation": "NGC 4567",
+      "aliases": [
+        "NGC4567",
+        "Butterfly Galaxies",
+        "Siamese Twins",
+        "2MASX J12363270+1115283",
+        "MCG +02-32-151",
+        "PGC 042064",
+        "SDSS J123632.70+111528.7",
+        "SDSS J123632.71+111528.8",
+        "UGC 07777"
+      ],
+      "type": "G",
+      "raHoursJ2000": 12.609086111111111,
+      "decDegreesJ2000": 11.258,
+      "magnitude": 11.32,
+      "majorArcminutes": 2.74
+    },
+    {
+      "id": "dso-ngc4568",
+      "name": "NGC 4568",
+      "designation": "NGC 4568",
+      "aliases": [
+        "NGC4568",
+        "Butterfly Galaxies",
+        "Siamese Twins",
+        "2MASX J12363429+1114190",
+        "MCG +02-32-152",
+        "PGC 042069",
+        "SDSS J123634.26+111419.9",
+        "SDSS J123634.26+111420.0",
+        "UGC 07776"
+      ],
+      "type": "G",
+      "raHoursJ2000": 12.609516666666666,
+      "decDegreesJ2000": 11.238888888888889,
+      "magnitude": 10.8,
+      "majorArcminutes": 4.31
+    },
+    {
+      "id": "dso-ngc4609",
+      "name": "NGC 4609",
+      "designation": "NGC 4609",
+      "aliases": [
+        "NGC4609",
+        "Coalsack Cluster",
+        "C 098",
+        "MWSC 2062"
+      ],
+      "type": "OCl",
+      "raHoursJ2000": 12.704675,
+      "decDegreesJ2000": -62.99575,
+      "magnitude": 6.9,
+      "majorArcminutes": 5.4
+    },
+    {
       "id": "dso-ngc4631",
       "name": "NGC 4631",
       "designation": "NGC 4631",
       "aliases": [
         "NGC4631",
-        "Whale Galaxy"
+        "Whale Galaxy",
+        "2MASX J12420800+3232294",
+        "C 032",
+        "IRAS 12396+3249",
+        "MCG +06-28-020",
+        "PGC 042637",
+        "UGC 07865"
       ],
       "type": "G",
       "raHoursJ2000": 12.702224999999999,
@@ -551,11 +2783,33 @@
       "majorArcminutes": 14.45
     },
     {
+      "id": "dso-ngc4651",
+      "name": "NGC 4651",
+      "designation": "NGC 4651",
+      "aliases": [
+        "NGC4651",
+        "Umbrella Galaxy",
+        "2MASX J12434262+1623362",
+        "IRAS 12412+1639",
+        "MCG +03-33-001",
+        "PGC 042833",
+        "SDSS J124342.64+162335.9",
+        "UGC 07901"
+      ],
+      "type": "G",
+      "raHoursJ2000": 12.728508333333334,
+      "decDegreesJ2000": 16.39338888888889,
+      "magnitude": 10.82,
+      "majorArcminutes": 3.87
+    },
+    {
       "id": "dso-ngc4656",
       "name": "NGC 4656",
       "designation": "NGC 4656",
       "aliases": [
-        "NGC4656"
+        "NGC4656",
+        "MCG +05-30-066",
+        "UGC 07907"
       ],
       "type": "GPair",
       "raHoursJ2000": 12.732702777777778,
@@ -564,11 +2818,31 @@
       "majorArcminutes": 8.0
     },
     {
+      "id": "dso-ngc4676",
+      "name": "NGC 4676",
+      "designation": "NGC 4676",
+      "aliases": [
+        "NGC4676",
+        "Mice Galaxy",
+        "IRAS 12437+3059"
+      ],
+      "type": "GPair",
+      "raHoursJ2000": 12.76963888888889,
+      "decDegreesJ2000": 30.72722222222222,
+      "magnitude": null,
+      "majorArcminutes": 3.0
+    },
+    {
       "id": "dso-ngc4697",
       "name": "NGC 4697",
       "designation": "NGC 4697",
       "aliases": [
-        "NGC4697"
+        "NGC4697",
+        "2MASX J12483590-0548030",
+        "C 052",
+        "MCG -01-33-010",
+        "PGC 043276",
+        "UGCA 300"
       ],
       "type": "G",
       "raHoursJ2000": 12.809966666666668,
@@ -581,7 +2855,12 @@
       "name": "NGC 4725",
       "designation": "NGC 4725",
       "aliases": [
-        "NGC4725"
+        "NGC4725",
+        "2MASX J12502661+2530027",
+        "MCG +04-30-022",
+        "PGC 043451",
+        "SDSS J125026.57+253002.7",
+        "UGC 07989"
       ],
       "type": "G",
       "raHoursJ2000": 12.840716666666667,
@@ -590,11 +2869,34 @@
       "majorArcminutes": 9.71
     },
     {
+      "id": "dso-ngc4755",
+      "name": "NGC 4755",
+      "designation": "NGC 4755",
+      "aliases": [
+        "NGC4755",
+        "Herschel's Jewel Box",
+        "kappa Crucis Cluster",
+        "C 094",
+        "MWSC 2072"
+      ],
+      "type": "OCl",
+      "raHoursJ2000": 12.893633333333334,
+      "decDegreesJ2000": -60.35630555555556,
+      "magnitude": null,
+      "majorArcminutes": 7.8
+    },
+    {
       "id": "dso-ngc4945",
       "name": "NGC 4945",
       "designation": "NGC 4945",
       "aliases": [
-        "NGC4945"
+        "NGC4945",
+        "2MASX J13052727-4928044",
+        "C 083",
+        "ESO 219-024",
+        "ESO-LV 219-0240",
+        "IRAS 13025-4911",
+        "PGC 045279"
       ],
       "type": "G",
       "raHoursJ2000": 13.090966666666667,
@@ -607,7 +2909,13 @@
       "name": "NGC 5005",
       "designation": "NGC 5005",
       "aliases": [
-        "NGC5005"
+        "NGC5005",
+        "2MASX J13105631+3703321",
+        "C 029",
+        "IRAS 13086+3719",
+        "MCG +06-29-052",
+        "PGC 045749",
+        "UGC 08256"
       ],
       "type": "G",
       "raHoursJ2000": 13.182286111111111,
@@ -620,7 +2928,13 @@
       "name": "NGC 5033",
       "designation": "NGC 5033",
       "aliases": [
-        "NGC5033"
+        "NGC5033",
+        "2MASX J13132753+3635371",
+        "IRAS 13111+3651",
+        "MCG +06-29-062",
+        "PGC 045948",
+        "SDSS J131327.49+363538.0",
+        "UGC 08307"
       ],
       "type": "G",
       "raHoursJ2000": 13.224297222222223,
@@ -633,7 +2947,13 @@
       "name": "NGC 5102",
       "designation": "NGC 5102",
       "aliases": [
-        "NGC5102"
+        "NGC5102",
+        "2MASX J13215765-3637487",
+        "ESO 382-050",
+        "ESO-LV 382-0500",
+        "IRAS 13191-3622",
+        "MCG -06-29-031",
+        "PGC 046674"
       ],
       "type": "G",
       "raHoursJ2000": 13.366002777777778,
@@ -647,7 +2967,14 @@
       "designation": "NGC 5128",
       "aliases": [
         "NGC5128",
-        "Centaurus A"
+        "Centaurus A",
+        "2MASX J13252775-4301073",
+        "C 077",
+        "ESO 270-009",
+        "ESO-LV 270-0090",
+        "IRAS 13225-4245",
+        "MCG -07-28-001",
+        "PGC 046957"
       ],
       "type": "G",
       "raHoursJ2000": 13.424338888888888,
@@ -656,11 +2983,29 @@
       "majorArcminutes": 25.88
     },
     {
+      "id": "dso-ngc5139",
+      "name": "NGC 5139",
+      "designation": "NGC 5139",
+      "aliases": [
+        "NGC5139",
+        "Omega Centauri",
+        "C 080",
+        "MWSC 2120"
+      ],
+      "type": "GCl",
+      "raHoursJ2000": 13.446080555555556,
+      "decDegreesJ2000": -47.47686111111111,
+      "magnitude": 5.33,
+      "majorArcminutes": 27.0
+    },
+    {
       "id": "dso-ngc5189",
       "name": "NGC 5189",
       "designation": "NGC 5189",
       "aliases": [
-        "NGC5189"
+        "NGC5189",
+        "ESO 096-016",
+        "PN G307.2-03.4"
       ],
       "type": "PN",
       "raHoursJ2000": 13.559141666666667,
@@ -673,7 +3018,14 @@
       "name": "NGC 5248",
       "designation": "NGC 5248",
       "aliases": [
-        "NGC5248"
+        "NGC5248",
+        "2MASX J13373206+0853062",
+        "C 045",
+        "IRAS 13350+0908",
+        "MCG +02-35-015",
+        "PGC 048130",
+        "SDSS J133732.02+085306.6",
+        "UGC 08616"
       ],
       "type": "G",
       "raHoursJ2000": 13.62556111111111,
@@ -686,7 +3038,14 @@
       "name": "NGC 5253",
       "designation": "NGC 5253",
       "aliases": [
-        "NGC5253"
+        "NGC5253",
+        "2MASX J13395599-3138241",
+        "ESO 445-004",
+        "ESO-LV 445-0040",
+        "IRAS 13370-3123",
+        "MCG -05-32-060",
+        "PGC 048334",
+        "UGCA 369"
       ],
       "type": "G",
       "raHoursJ2000": 13.665544444444444,
@@ -699,7 +3058,14 @@
       "name": "NGC 5746",
       "designation": "NGC 5746",
       "aliases": [
-        "NGC5746"
+        "NGC5746",
+        "2MASX J14445600+0157170",
+        "IRAS 14424+0209",
+        "MCG +00-38-005",
+        "PGC 052665",
+        "SDSS J144455.91+015717.8",
+        "SDSS J144455.91+015718.0",
+        "UGC 09499"
       ],
       "type": "G",
       "raHoursJ2000": 14.748866666666666,
@@ -708,11 +3074,38 @@
       "majorArcminutes": 7.24
     },
     {
+      "id": "dso-ngc5866",
+      "name": "M102",
+      "designation": "NGC 5866",
+      "aliases": [
+        "NGC5866",
+        "2MASX J15062956+5545479",
+        "IRAS 15051+5557",
+        "MCG +09-25-017",
+        "PGC 053933",
+        "UGC 09723",
+        "M 102",
+        "Messier 102"
+      ],
+      "type": "G",
+      "raHoursJ2000": 15.108194444444445,
+      "decDegreesJ2000": 55.763222222222225,
+      "magnitude": 9.89,
+      "majorArcminutes": 6.31
+    },
+    {
       "id": "dso-ngc5907",
       "name": "NGC 5907",
       "designation": "NGC 5907",
       "aliases": [
-        "NGC5907"
+        "NGC5907",
+        "2MASX J15155368+5619438",
+        "IRAS 15146+5629",
+        "MCG +09-25-040",
+        "PGC 054470",
+        "SDSS J151553.77+561943.5",
+        "SDSS J151553.77+561943.6",
+        "UGC 09801"
       ],
       "type": "G",
       "raHoursJ2000": 15.264936111111112,
@@ -721,11 +3114,182 @@
       "majorArcminutes": 11.3
     },
     {
+      "id": "dso-ngc6087",
+      "name": "NGC 6087",
+      "designation": "NGC 6087",
+      "aliases": [
+        "NGC6087",
+        "S Nor Cluster",
+        "C 089",
+        "MWSC 2382"
+      ],
+      "type": "OCl",
+      "raHoursJ2000": 16.31405,
+      "decDegreesJ2000": -57.93458333333333,
+      "magnitude": 5.4,
+      "majorArcminutes": 10.2
+    },
+    {
+      "id": "dso-ngc6188",
+      "name": "NGC 6188",
+      "designation": "NGC 6188",
+      "aliases": [
+        "NGC6188",
+        "Rim Nebula"
+      ],
+      "type": "Neb",
+      "raHoursJ2000": 16.668288888888892,
+      "decDegreesJ2000": -48.662277777777774,
+      "magnitude": null,
+      "majorArcminutes": 20.0
+    },
+    {
+      "id": "dso-ngc6302",
+      "name": "NGC 6302",
+      "designation": "NGC 6302",
+      "aliases": [
+        "NGC6302",
+        "Bug Nebula",
+        "Butterfly Nebula",
+        "2MASX J17134463-3706111",
+        "C 069",
+        "ESO 392-005",
+        "IRAS 17103-3702",
+        "PN G349.5+01.0"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 17.229063888888888,
+      "decDegreesJ2000": -37.10313888888889,
+      "magnitude": 9.6,
+      "majorArcminutes": 0.74
+    },
+    {
+      "id": "dso-ngc6309",
+      "name": "NGC 6309",
+      "designation": "NGC 6309",
+      "aliases": [
+        "NGC6309",
+        "Box Nebula",
+        "IRAS 17112-1251",
+        "PN G009.6+14.8"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 17.234527777777778,
+      "decDegreesJ2000": -12.910555555555556,
+      "magnitude": 11.5,
+      "majorArcminutes": 0.26
+    },
+    {
+      "id": "dso-ngc6357",
+      "name": "NGC 6357",
+      "designation": "NGC 6357",
+      "aliases": [
+        "NGC6357",
+        "the War and Peace Nebula",
+        "MWSC 2588"
+      ],
+      "type": "Cl+N",
+      "raHoursJ2000": 17.412102777777775,
+      "decDegreesJ2000": -34.20133333333334,
+      "magnitude": null,
+      "majorArcminutes": 3.9
+    },
+    {
+      "id": "dso-ngc6369",
+      "name": "NGC 6369",
+      "designation": "NGC 6369",
+      "aliases": [
+        "NGC6369",
+        "Little Ghost Nebula",
+        "ESO 520-003",
+        "IRAS 17262-2343",
+        "PN G002.4+05.8"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 17.48902777777778,
+      "decDegreesJ2000": -23.759444444444444,
+      "magnitude": 11.4,
+      "majorArcminutes": 0.63
+    },
+    {
+      "id": "dso-ngc6445",
+      "name": "NGC 6445",
+      "designation": "NGC 6445",
+      "aliases": [
+        "NGC6445",
+        "Little Gem",
+        "ESO 589-009",
+        "PN G008.0+03.9"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 17.82085,
+      "decDegreesJ2000": -20.0095,
+      "magnitude": 11.2,
+      "majorArcminutes": 0.55
+    },
+    {
+      "id": "dso-ngc6537",
+      "name": "NGC 6537",
+      "designation": "NGC 6537",
+      "aliases": [
+        "NGC6537",
+        "Red Spider Nebula",
+        "2MASX J18051311-1950348",
+        "ESO 590-001",
+        "PN G010.1+00.7"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 18.086972222222222,
+      "decDegreesJ2000": -19.842972222222222,
+      "magnitude": 11.6,
+      "majorArcminutes": 0.17
+    },
+    {
+      "id": "dso-ngc6543",
+      "name": "NGC 6543",
+      "designation": "NGC 6543",
+      "aliases": [
+        "NGC6543",
+        "Cat's Eye Nebula",
+        "2MASX J17583335+6637591",
+        "C 006",
+        "IRAS 17584+6638",
+        "PN G096.4+29.9"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 17.975941666666664,
+      "decDegreesJ2000": 66.63319444444444,
+      "magnitude": 9.01,
+      "majorArcminutes": 0.9
+    },
+    {
+      "id": "dso-ngc6741",
+      "name": "NGC 6741",
+      "designation": "NGC 6741",
+      "aliases": [
+        "NGC6741",
+        "Phantom Streak Nebula",
+        "IRAS 19000-0031",
+        "PN G033.8-02.6"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 19.04361111111111,
+      "decDegreesJ2000": -0.4493888888888889,
+      "magnitude": 11.5,
+      "majorArcminutes": 0.13
+    },
+    {
       "id": "dso-ngc6744",
       "name": "NGC 6744",
       "designation": "NGC 6744",
       "aliases": [
-        "NGC6744"
+        "NGC6744",
+        "2MASX J19094609-6351271",
+        "C 101",
+        "ESO 104-042",
+        "ESO-LV 104-0420",
+        "IRAS 19051-6357",
+        "PGC 062836"
       ],
       "type": "G",
       "raHoursJ2000": 19.162805555555554,
@@ -734,12 +3298,48 @@
       "majorArcminutes": 15.67
     },
     {
+      "id": "dso-ngc6818",
+      "name": "NGC 6818",
+      "designation": "NGC 6818",
+      "aliases": [
+        "NGC6818",
+        "Little Gem Nebula",
+        "IRAS 19411-1416",
+        "PN G025.8-17.9"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 19.732702777777774,
+      "decDegreesJ2000": -14.153166666666667,
+      "magnitude": 9.3,
+      "majorArcminutes": 0.77
+    },
+    {
+      "id": "dso-ngc6819",
+      "name": "NGC 6819",
+      "designation": "NGC 6819",
+      "aliases": [
+        "NGC6819",
+        "Foxhead Cluster",
+        "MWSC 3155"
+      ],
+      "type": "OCl",
+      "raHoursJ2000": 19.688358333333333,
+      "decDegreesJ2000": 40.186749999999996,
+      "magnitude": 7.3,
+      "majorArcminutes": 6.9
+    },
+    {
       "id": "dso-ngc6822",
       "name": "NGC 6822",
       "designation": "NGC 6822",
       "aliases": [
         "NGC6822",
-        "Barnard's Galaxy"
+        "Barnard's Galaxy",
+        "2MASX J19445619-1447512",
+        "C 057",
+        "IRAS 19420-1450",
+        "MCG -02-50-006",
+        "PGC 063616"
       ],
       "type": "G",
       "raHoursJ2000": 19.749372222222224,
@@ -748,12 +3348,72 @@
       "majorArcminutes": 17.38
     },
     {
+      "id": "dso-ngc6826",
+      "name": "NGC 6826",
+      "designation": "NGC 6826",
+      "aliases": [
+        "NGC6826",
+        "Blinking Planetary",
+        "2MASX J19444814+5031304",
+        "C 015",
+        "IRAS 19434+5024",
+        "PN G083.5+12.7"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 19.746697222222224,
+      "decDegreesJ2000": 50.52502777777778,
+      "magnitude": 9.44,
+      "majorArcminutes": 0.42
+    },
+    {
+      "id": "dso-ngc6888",
+      "name": "NGC 6888",
+      "designation": "NGC 6888",
+      "aliases": [
+        "NGC6888",
+        "Crescent Nebula",
+        "BD +37 3821",
+        "C 027",
+        "HD 192163",
+        "HIP 099546",
+        "LBN 203"
+      ],
+      "type": "HII",
+      "raHoursJ2000": 20.201819444444443,
+      "decDegreesJ2000": 38.35494444444445,
+      "magnitude": null,
+      "majorArcminutes": 20.0
+    },
+    {
+      "id": "dso-ngc6905",
+      "name": "NGC 6905",
+      "designation": "NGC 6905",
+      "aliases": [
+        "NGC6905",
+        "Blue Flash Nebula",
+        "2MASX J20222299+2006162",
+        "IRAS 20201+1956",
+        "PN G061.4-09.5"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 20.37305277777778,
+      "decDegreesJ2000": 20.10452777777778,
+      "magnitude": 11.1,
+      "majorArcminutes": 0.67
+    },
+    {
       "id": "dso-ngc6946",
       "name": "NGC 6946",
       "designation": "NGC 6946",
       "aliases": [
         "NGC6946",
-        "Fireworks Galaxy"
+        "Fireworks Galaxy",
+        "2MASX J20345233+6009132",
+        "C 012",
+        "IRAS 20338+5958",
+        "MCG +10-29-006",
+        "PGC 065001",
+        "UGC 11597"
       ],
       "type": "G",
       "raHoursJ2000": 20.5812,
@@ -762,11 +3422,132 @@
       "majorArcminutes": 11.4
     },
     {
+      "id": "dso-ngc6960",
+      "name": "NGC 6960",
+      "designation": "NGC 6960",
+      "aliases": [
+        "NGC6960",
+        "Veil Nebula",
+        "Filamentary Nebula",
+        "Western Veil",
+        "C 034",
+        "LBN 191"
+      ],
+      "type": "SNR",
+      "raHoursJ2000": 20.76616111111111,
+      "decDegreesJ2000": 30.595138888888886,
+      "magnitude": null,
+      "majorArcminutes": 210.0
+    },
+    {
+      "id": "dso-ngc6992",
+      "name": "NGC 6992",
+      "designation": "NGC 6992",
+      "aliases": [
+        "NGC6992",
+        "Eastern Veil",
+        "Network Nebula",
+        "C 033"
+      ],
+      "type": "SNR",
+      "raHoursJ2000": 20.938630555555555,
+      "decDegreesJ2000": 31.74275,
+      "magnitude": null,
+      "majorArcminutes": 60.0
+    },
+    {
+      "id": "dso-ngc6995",
+      "name": "NGC 6995",
+      "designation": "NGC 6995",
+      "aliases": [
+        "NGC6995",
+        "Eastern Veil",
+        "Network Nebula"
+      ],
+      "type": "SNR",
+      "raHoursJ2000": 20.95298888888889,
+      "decDegreesJ2000": 31.235166666666668,
+      "magnitude": null,
+      "majorArcminutes": 12.0
+    },
+    {
+      "id": "dso-ngc7000",
+      "name": "NGC 7000",
+      "designation": "NGC 7000",
+      "aliases": [
+        "NGC7000",
+        "North America Nebula",
+        "C 020",
+        "LBN 373"
+      ],
+      "type": "HII",
+      "raHoursJ2000": 20.988094444444446,
+      "decDegreesJ2000": 44.528777777777776,
+      "magnitude": null,
+      "majorArcminutes": 120.0
+    },
+    {
+      "id": "dso-ngc7009",
+      "name": "NGC 7009",
+      "designation": "NGC 7009",
+      "aliases": [
+        "NGC7009",
+        "Saturn Nebula",
+        "2MASX J21041082-1121481",
+        "C 055",
+        "IRAS 21014-1133",
+        "PN G037.7-34.5"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 21.06966388888889,
+      "decDegreesJ2000": -11.363249999999999,
+      "magnitude": 8.0,
+      "majorArcminutes": 0.7
+    },
+    {
+      "id": "dso-ngc7023",
+      "name": "NGC 7023",
+      "designation": "NGC 7023",
+      "aliases": [
+        "NGC7023",
+        "Iris Nebula",
+        "C 004",
+        "IRAS 21009+6758",
+        "LBN 487"
+      ],
+      "type": "Neb",
+      "raHoursJ2000": 21.02656111111111,
+      "decDegreesJ2000": 68.16955555555556,
+      "magnitude": null,
+      "majorArcminutes": 10.0
+    },
+    {
+      "id": "dso-ngc7293",
+      "name": "NGC 7293",
+      "designation": "NGC 7293",
+      "aliases": [
+        "NGC7293",
+        "Helix Nebula",
+        "C 063",
+        "ESO 602-022",
+        "PN G036.1-57.1"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 22.494047222222225,
+      "decDegreesJ2000": -20.837333333333333,
+      "magnitude": 7.3,
+      "majorArcminutes": 16.33
+    },
+    {
       "id": "dso-ngc7318a",
       "name": "NGC 7318A",
       "designation": "NGC 7318A",
       "aliases": [
-        "NGC7318A"
+        "NGC7318A",
+        "2MASX J22355791+3357562",
+        "MCG +06-49-039",
+        "PGC 069260",
+        "UGC 12099"
       ],
       "type": "G",
       "raHoursJ2000": 22.59909722222222,
@@ -779,7 +3560,10 @@
       "name": "NGC 7318B",
       "designation": "NGC 7318B",
       "aliases": [
-        "NGC7318B"
+        "NGC7318B",
+        "MCG +06-49-040",
+        "PGC 069263",
+        "UGC 12100"
       ],
       "type": "G",
       "raHoursJ2000": 22.59955833333333,
@@ -792,7 +3576,14 @@
       "name": "NGC 7331",
       "designation": "NGC 7331",
       "aliases": [
-        "NGC7331"
+        "NGC7331",
+        "2MASX J22370410+3424573",
+        "C 030",
+        "IRAS 22347+3409",
+        "MCG +06-49-045",
+        "PGC 069327",
+        "SDSS J223704.05+342456.8",
+        "UGC 12113"
       ],
       "type": "G",
       "raHoursJ2000": 22.617780555555555,
@@ -805,7 +3596,14 @@
       "name": "NGC 7479",
       "designation": "NGC 7479",
       "aliases": [
-        "NGC7479"
+        "NGC7479",
+        "2MASX J23045666+1219223",
+        "C 044",
+        "IRAS 23024+1203",
+        "MCG +02-58-060",
+        "PGC 070419",
+        "SDSS J230456.65+121922.3",
+        "UGC 12343"
       ],
       "type": "G",
       "raHoursJ2000": 23.082402777777776,
@@ -814,11 +3612,52 @@
       "majorArcminutes": 3.65
     },
     {
+      "id": "dso-ngc7635",
+      "name": "NGC 7635",
+      "designation": "NGC 7635",
+      "aliases": [
+        "NGC7635",
+        "Bubble Nebula",
+        "C 011",
+        "LBN 548"
+      ],
+      "type": "HII",
+      "raHoursJ2000": 23.346,
+      "decDegreesJ2000": 61.212361111111115,
+      "magnitude": null,
+      "majorArcminutes": 15.0
+    },
+    {
+      "id": "dso-ngc7662",
+      "name": "NGC 7662",
+      "designation": "NGC 7662",
+      "aliases": [
+        "NGC7662",
+        "Copeland's Blue Snowball",
+        "2MASX J23255415+4232111",
+        "C 022",
+        "IRAS 23234+4215",
+        "PN G106.5-17.6"
+      ],
+      "type": "PN",
+      "raHoursJ2000": 23.43163888888889,
+      "decDegreesJ2000": 42.53494444444444,
+      "magnitude": 8.3,
+      "majorArcminutes": 0.28
+    },
+    {
       "id": "dso-ngc7814",
       "name": "NGC 7814",
       "designation": "NGC 7814",
       "aliases": [
-        "NGC7814"
+        "NGC7814",
+        "2MASX J00031494+1608428",
+        "C 043",
+        "MCG +03-01-020",
+        "PGC 000218",
+        "SDSS J000315.04+160844.7",
+        "SDSS J000315.04+160844.8",
+        "UGC 00008"
       ],
       "type": "G",
       "raHoursJ2000": 0.054136111111111114,
@@ -827,20 +3666,88 @@
       "majorArcminutes": 4.37
     },
     {
-      "id": "dso-mel022",
-      "name": "M45",
-      "designation": "Melotte 22",
+      "id": "dso-pgc000143",
+      "name": "PGC 143",
+      "designation": "PGC 143",
       "aliases": [
-        "M 45",
-        "Messier 45",
-        "Mel022",
-        "Pleiades"
+        "PGC000143",
+        "Wolf-Lundmark-Melotte",
+        "WLM Galaxy",
+        "MCG-03-01-015",
+        "UGCA 444"
       ],
-      "type": "OCl",
-      "raHoursJ2000": 3.7912777777777777,
-      "decDegreesJ2000": 24.10527777777778,
-      "magnitude": 1.2,
-      "majorArcminutes": 150.0,
+      "type": "G",
+      "raHoursJ2000": 0.032822222222222225,
+      "decDegreesJ2000": -15.460916666666666,
+      "magnitude": 10.76,
+      "majorArcminutes": 10.47,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-pgc029653",
+      "name": "PGC 29653",
+      "designation": "PGC 29653",
+      "aliases": [
+        "PGC029653",
+        "Sextans A",
+        "MCG-01-26-030",
+        "UGCA 205"
+      ],
+      "type": "G",
+      "raHoursJ2000": 10.183555555555555,
+      "decDegreesJ2000": -4.692777777777778,
+      "magnitude": 11.77,
+      "majorArcminutes": 5.25,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-pgc088608",
+      "name": "PGC 88608",
+      "designation": "PGC 88608",
+      "aliases": [
+        "PGC088608",
+        "Sextans Dwarf Spheroidal"
+      ],
+      "type": "G",
+      "raHoursJ2000": 10.217472222222222,
+      "decDegreesJ2000": -1.6147222222222224,
+      "magnitude": 10.4,
+      "majorArcminutes": 30.2,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-ugc05373",
+      "name": "UGC 5373",
+      "designation": "UGC 5373",
+      "aliases": [
+        "UGC05373",
+        "Sextans B",
+        "MCG+01-26-005",
+        "PGC 028913",
+        "SDSS J100000.82+052009.5"
+      ],
+      "type": "G",
+      "raHoursJ2000": 10.000027777777778,
+      "decDegreesJ2000": 5.332222222222222,
+      "magnitude": 11.51,
+      "majorArcminutes": 4.9,
+      "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
+    },
+    {
+      "id": "dso-ugc05470",
+      "name": "UGC 5470",
+      "designation": "UGC 5470",
+      "aliases": [
+        "UGC05470",
+        "Leo I",
+        "MCG+02-26-027",
+        "PGC 029488"
+      ],
+      "type": "G",
+      "raHoursJ2000": 10.141138888888888,
+      "decDegreesJ2000": 12.30638888888889,
+      "magnitude": 10.36,
+      "majorArcminutes": 11.75,
       "sourceUrl": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv"
     }
   ]

@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { deepSkyDiscovery } from './deep-sky-discovery.mjs';
 const web = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const root = path.resolve(web, '../..');
 const source = fs.readFileSync(path.join(root, 'data/catalog/bright-sky.json'));
@@ -26,6 +27,13 @@ const overlayManifest=JSON.parse(fs.readFileSync(path.join(root,'data/catalog/ov
 if(crypto.createHash('sha256').update(overlayBytes).digest('hex')!==overlayManifest.sha256)throw new Error('Overlay fingerprint mismatch');
 for(const asset of overlayManifest.artFiles){if(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,asset.file))).digest('hex')!==asset.sha256)throw new Error('Artwork fingerprint mismatch');}
 for(const file of ['overlays.json','overlays-manifest.json','sun-content.json'])fs.copyFileSync(path.join(root,'data/catalog',file),path.join(generated,file));
+const supplement=JSON.parse(fs.readFileSync(path.join(root,'data/catalog/mobile-deep-sky.json'),'utf8'));
+const discoveryNames=JSON.parse(fs.readFileSync(path.join(root,'data/catalog/mobile-discovery-names.json'),'utf8'));
+const deepSky=deepSkyDiscovery(JSON.parse(overlayBytes),supplement,discoveryNames);
+fs.writeFileSync(path.join(generated,'deep-sky.json'),JSON.stringify(deepSky));
+fs.writeFileSync(path.join(generated,'search-names.json'),JSON.stringify(
+ Object.fromEntries(Object.entries(discoveryNames).filter(([id])=>!id.startsWith('dso-'))),
+));
 const sun=JSON.parse(fs.readFileSync(path.join(generated,'sun-content.json')));
 for(const row of Object.values(sun))if(row.image?.sha256&&crypto.createHash('sha256').update(fs.readFileSync(path.join(web,'public',row.image.url))).digest('hex')!==row.image.sha256)throw new Error('Object photograph fingerprint mismatch');
 const media=JSON.parse(fs.readFileSync(path.join(root,'data/catalog/object-media.json'),'utf8'));
@@ -49,6 +57,8 @@ for(const [folder,dataFile,manifestFile] of [['events','calendar.json','calendar
 const {scienceStatus}=await import('./science-status.mjs');
 const eventManifest=JSON.parse(fs.readFileSync(path.join(generated,'calendar-manifest.json'),'utf8'));
 const engineVersion=JSON.parse(fs.readFileSync(path.join(web,'package.json'),'utf8')).dependencies['astronomy-engine'];
-fs.writeFileSync(path.join(generated,'data-status.json'),JSON.stringify(scienceStatus(manifest,overlayManifest,eventManifest,engineVersion)));
+fs.writeFileSync(path.join(generated,'data-status.json'),JSON.stringify(
+ scienceStatus(manifest,{...overlayManifest,deepSkyCount:deepSky.length},eventManifest,engineVersion),
+));
 const {verifyBrand}=await import('./verify-brand.mjs');await verifyBrand();
-const {stageOffline}=await import("./stage-offline.mjs");await stageOffline(web);
+const {stageOffline}=await import("./stage-offline.mjs");await stageOffline(web,supplement.addendum);

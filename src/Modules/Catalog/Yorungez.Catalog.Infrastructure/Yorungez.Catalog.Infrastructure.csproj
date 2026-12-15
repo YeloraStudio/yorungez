@@ -10,6 +10,8 @@
     <EmbeddedResource Include="../../../../data/places/manifest.json" LogicalName="Yorungez.Catalog.Infrastructure.Data.places-manifest.json" />
     <EmbeddedResource Include="../../../../data/catalog/overlays.json" LogicalName="Yorungez.Catalog.Infrastructure.Data.overlays.json" />
     <EmbeddedResource Include="../../../../data/catalog/overlays-manifest.json" LogicalName="Yorungez.Catalog.Infrastructure.Data.overlays-manifest.json" />
+    <EmbeddedResource Include="../../../../data/catalog/mobile-deep-sky.json" LogicalName="Yorungez.Catalog.Infrastructure.Data.deep-sky-discovery.json" />
+    <EmbeddedResource Include="../../../../data/catalog/mobile-discovery-names.json" LogicalName="Yorungez.Catalog.Infrastructure.Data.discovery-names.json" />
     <EmbeddedResource Include="../../../../data/catalog/bright-sky.json" LogicalName="Yorungez.Catalog.Infrastructure.Data.bright-sky.json" />
     <EmbeddedResource Include="../../../../data/catalog/manifest.json" LogicalName="Yorungez.Catalog.Infrastructure.Data.catalog-manifest.json" />
   </ItemGroup>
