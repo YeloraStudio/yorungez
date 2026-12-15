@@ -1,11 +1,23 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-export async function stageOffline(web){
+import { createHash } from 'node:crypto';
+export async function stageOffline(web,addendum){
  const read=async name=>JSON.parse(await fs.readFile(path.join(web,'generated',name),'utf8'));
- const [catalog,manifest,glossary,overlays,overlayManifest]=await Promise.all(['catalog.json','manifest.json','glossary.json','overlays.json','overlays-manifest.json'].map(read));
+ const [catalog,manifest,glossary,overlays,overlayManifest,deepSky,searchNames]=await Promise.all(
+  ['catalog.json','manifest.json','glossary.json','overlays.json','overlays-manifest.json','deep-sky.json','search-names.json'].map(read),
+ );
  const provenance=Object.fromEntries(['version','derivedSha256','starCount','brightCount','constellationCount','sources','attribution','limitations'].map(k=>[k,manifest[k]]));
+ const overlayProvenance={
+  sha256:createHash('sha256').update(JSON.stringify({schemaVersion:overlays.schemaVersion,deepSky,art:overlays.art})).digest('hex'),
+  baseSha256:overlayManifest.sha256,
+  attribution:{...overlayManifest.attribution,deepSky:'OpenNGC, Mattia Verga and contributors, CC BY-SA 4.0; Messier catalogue and selected named objects, reformatted'},
+  sources:[...overlayManifest.sources,addendum],
+ };
  const dir=path.join(web,'public/pwa');await fs.mkdir(dir,{recursive:true});
- await fs.writeFile(path.join(dir,'catalog.json'),JSON.stringify({catalog:{...catalog,deepSky:overlays.deepSky,art:overlays.art},provenance,overlayProvenance:{sha256:overlayManifest.sha256,attribution:overlayManifest.attribution},glossary}));
+ await fs.writeFile(path.join(dir,'catalog.json'),JSON.stringify({
+  catalog:{...catalog,deepSky,searchNames,art:overlays.art},
+  provenance,overlayProvenance,glossary,
+ }));
  await fs.copyFile(path.join(web,'generated/calendar.json'),path.join(dir,'calendar.json'));
  const {assets:brand}=JSON.parse(await fs.readFile(path.join(web,'../../data/branding/assets.json'),'utf8'));
  for(const size of [192,512])await fs.copyFile(path.join(web,'public',brand['app'+size].src),path.join(dir,`icon-${size}.png`));

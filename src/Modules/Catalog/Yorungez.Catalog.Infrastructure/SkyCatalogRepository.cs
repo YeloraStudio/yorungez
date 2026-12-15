@@ -12,6 +12,10 @@ public sealed class SkyCatalogRepository : ISkyCatalogRepository
     private static readonly Lazy<SkyOverlaySnapshot> Overlays = new(LoadOverlays);
     public SkyOverlaySnapshot ReadOverlays() => Overlays.Value;
 
+    private sealed record DeepSkySupplement(CatalogSource Source, CatalogSource Addendum, DeepSkyObject[] DeepSky,
+        Dictionary<string, string[]> AliasesById);
+    private sealed record DiscoveryName(Dictionary<string, string>? Names, string[] Aliases);
+
     private static SkyOverlaySnapshot LoadOverlays()
     {
         var assembly = typeof(SkyCatalogRepository).Assembly;
@@ -25,13 +29,38 @@ public sealed class SkyCatalogRepository : ISkyCatalogRepository
             throw new InvalidOperationException("Sky overlay catalogue fingerprint mismatch.");
         var overlays = JsonSerializer.Deserialize<SkyOverlays>(bytes, json)!;
         if (overlays.DeepSky.Length != provenance.DeepSkyCount || overlays.Art.Figures.Length != provenance.ArtCount
-            || overlays.DeepSky.Select(o => o.Id).Distinct().Count() != overlays.DeepSky.Length
-            || overlays.DeepSky.Any(o => !double.IsFinite(o.RaHoursJ2000) || o.RaHoursJ2000 is < 0 or >= 24
-                || !double.IsFinite(o.DecDegreesJ2000) || o.DecDegreesJ2000 is < -90 or > 90)
             || overlays.Art.Figures.Any(f => f.Anchors.Length != 3 || f.Size.Length != 2
                 || f.Anchors.Any(i => i < 0 || i >= overlays.Art.Anchors.Length)))
             throw new InvalidOperationException("Invalid sky overlay identities or coordinates.");
-        return new(overlays, provenance);
+
+        using var supplementResource = assembly.GetManifestResourceStream("Yorungez.Catalog.Infrastructure.Data.deep-sky-discovery.json")!;
+        using var discoveryResource = assembly.GetManifestResourceStream("Yorungez.Catalog.Infrastructure.Data.discovery-names.json")!;
+        var supplement = JsonSerializer.Deserialize<DeepSkySupplement>(supplementResource, json)!;
+        var discoveryNames = JsonSerializer.Deserialize<Dictionary<string, DiscoveryName>>(discoveryResource, json)!;
+        var deepSky = overlays.DeepSky.Concat(supplement.DeepSky).Select(target =>
+        {
+            discoveryNames.TryGetValue(target.Id, out var discovery);
+            var aliases = target.Aliases.SelectMany(alias => alias.Split([',', ';'], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+                .Concat(supplement.AliasesById.GetValueOrDefault(target.Id) ?? [])
+                .Concat(discovery?.Aliases ?? []).Distinct(StringComparer.Ordinal).ToArray();
+            return target with { Names = discovery?.Names, Aliases = aliases };
+        }).ToArray();
+
+        if (deepSky.Select(o => o.Id).Distinct(StringComparer.Ordinal).Count() != deepSky.Length
+            || deepSky.Any(o => !double.IsFinite(o.RaHoursJ2000) || o.RaHoursJ2000 is < 0 or >= 24
+                || !double.IsFinite(o.DecDegreesJ2000) || o.DecDegreesJ2000 is < -90 or > 90))
+            throw new InvalidOperationException("Invalid shared deep-sky coordinates or identities.");
+
+        overlays = overlays with { DeepSky = deepSky };
+        var mergedProvenance = provenance with
+        {
+            BaseSha256 = provenance.Sha256,
+            Sha256 = Convert.ToHexStringLower(SHA256.HashData(JsonSerializer.SerializeToUtf8Bytes(overlays, json))),
+            DeepSkyCount = deepSky.Length,
+            Sources = [.. provenance.Sources.Append(supplement.Source).Append(supplement.Addendum).Distinct()],
+            Attribution = new(provenance.Attribution) { ["deepSky"] = "OpenNGC and addendum, Mattia Verga and contributors, CC BY-SA 4.0; selected and reformatted" },
+        };
+        return new(overlays, mergedProvenance);
     }
 
     private static SkyCatalogSnapshot Load()

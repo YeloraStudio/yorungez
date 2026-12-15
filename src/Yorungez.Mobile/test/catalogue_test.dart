@@ -27,7 +27,10 @@ void main() {
     },
   );
   test('bundled canonical catalogue opens offline with stable identities', () {
-    expect(catalogue.objects.length, 5342);
+    final deepSkyCount = catalogue.objects
+        .where((o) => o.kind == ObjectKind.deepSky)
+        .length;
+    expect(catalogue.objects.length, 5172 + deepSkyCount);
     expect(
       catalogue.objects.where((o) => o.kind == ObjectKind.star).length,
       5073,
@@ -36,10 +39,7 @@ void main() {
       catalogue.objects.where((o) => o.kind == ObjectKind.constellation).length,
       88,
     );
-    expect(
-      catalogue.objects.where((o) => o.kind == ObjectKind.deepSky).length,
-      170,
-    );
+    expect(deepSkyCount, greaterThanOrEqualTo(170));
     expect(catalogue.images.length, 30);
     expect(catalogue.notices, contains('Mattia Verga'));
     expect(catalogue.find('hyg-32263')!.raHours, 6.752481);
@@ -52,6 +52,82 @@ void main() {
     expect(results.map((o) => o.id), containsAll(['con-and', 'dso-ngc0224']));
     expect(catalogue.find('con-and')!.kind, ObjectKind.constellation);
   });
+
+  test('Pleiades names and identifiers resolve to the same open cluster', () {
+    for (final query in [
+      'M45',
+      'M-0045',
+      'Messier 45',
+      'Messier-045',
+      'Melotte 22',
+      'Mel022',
+      'Pleiades',
+      'The Pleiades',
+      'Ülker',
+      'Ulker',
+      'U\u0308lker',
+      'Seven Sisters',
+    ]) {
+      final cluster = searchObjects(catalogue.objects, query).first;
+      expect(cluster.id, 'dso-mel022', reason: query);
+      expect(cluster.subtype, 'OCl', reason: query);
+      expect(cluster.isGalaxy, isFalse, reason: query);
+    }
+    expect(searchObjects(catalogue.objects, 'M450'), isEmpty);
+    expect(searchObjects(catalogue.objects, 'M4').map((object) => object.id), [
+      'dso-ngc6121',
+    ]);
+  });
+
+  test('catalogue code variants and common EN/TR names find galaxies', () {
+    const aliases = {
+      'Messier-031': 'dso-ngc0224',
+      'NGC 000224': 'dso-ngc0224',
+      'PGC-002557': 'dso-ngc0224',
+      'UGC 454': 'dso-ngc0224',
+      'The Andromeda Galaxy': 'dso-ngc0224',
+      'Andromeda Galaksisi': 'dso-ngc0224',
+      'IC-00342': 'dso-ic0342',
+      'The Hidden Galaxy': 'dso-ic0342',
+      'IĞNE GÖKADASI': 'dso-ngc4565',
+      'Büyük Macellan Bulutu': 'dso-eso056-115',
+      'LMC': 'dso-eso056-115',
+      'PGC 17223': 'dso-eso056-115',
+      'ESO 56–115': 'dso-eso056-115',
+      'Small Magellanic Cloud': 'dso-ngc0292',
+      'HCG-0092': 'dso-hcg092',
+      'Messier 102': 'dso-ngc5866',
+    };
+    for (final entry in aliases.entries) {
+      final galaxy = searchObjects(catalogue.objects, entry.key).first;
+      expect(galaxy.id, entry.value, reason: entry.key);
+      expect(galaxy.isGalaxy, isTrue, reason: entry.key);
+    }
+  });
+
+  test(
+    'all Messier numbers have a unique entry, including the M40 double star',
+    () {
+      final deepSky = catalogue.objects
+          .where((object) => object.kind == ObjectKind.deepSky)
+          .toList();
+      for (var number = 1; number <= 110; number++) {
+        expect(
+          searchObjects(deepSky, 'M$number'),
+          hasLength(1),
+          reason: 'M$number',
+        );
+      }
+      final binary = searchObjects(catalogue.objects, 'Messier 40').single;
+      expect(binary.id, 'dso-m040');
+      expect(binary.subtype, '**');
+      expect(binary.isGalaxy, isFalse);
+      expect(
+        searchObjects(catalogue.objects, 'Barnard 033').single.id,
+        'dso-b033',
+      );
+    },
+  );
 
   test(
     'Turkish names, ASCII aliases and spaced identifiers are searchable',

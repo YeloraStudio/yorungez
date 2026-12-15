@@ -1,7 +1,7 @@
 import {commonsImage,messierArticleTitle} from "../../../../lib/object-media.ts";
 import { plainArticleText } from "../../../../lib/article-text.ts";
 import catalog from "../../../../generated/catalog.json";
-import overlays from "../../../../generated/overlays.json";
+import deepSky from "../../../../generated/deep-sky.json";
 import sun from "../../../../generated/sun-content.json";
 type Language = "tr" | "en";
 const titles:Record<string,Record<Language,string>>={sun:{tr:"Güneş",en:"Sun"},moon:{tr:"Ay",en:"Moon"},mercury:{tr:"Merkür",en:"Mercury_(planet)"},venus:{tr:"Venüs",en:"Venus"},mars:{tr:"Mars",en:"Mars"},jupiter:{tr:"Jüpiter",en:"Jupiter"},saturn:{tr:"Satürn",en:"Saturn"},uranus:{tr:"Uranüs",en:"Uranus"},neptune:{tr:"Neptün",en:"Neptune"}};
@@ -28,7 +28,7 @@ export async function GET(request:Request,{params}:{params:Promise<{id:string}>}
   if(id==="sun")return Response.json({...sun[language],extract:sun[language].extract.split("\n")[0]},{headers});
   let title=titles[id]?.[language];
   if(!title){const star=catalog.stars.find(s=>s.id===id);if(star?.name&&!star.name.startsWith("HYG "))title=star.name;}
-  if(!title){const dso=overlays.deepSky.find(o=>o.id===id);if(dso)title=messierArticleTitle(dso.name);}
+  if(!title){const dso=deepSky.find(o=>o.id===id);if(dso)title=messierArticleTitle(dso.name);}
   if(!title){const con=catalog.constellations.find(c=>c.id===id);if(con)title=language==="tr"?`${con.names.tr} (takımyıldız)`:`${con.names.en} (constellation)`;}
   if(!title)return Response.json({code:"Catalog.NoArticle"},{status:404,headers});
   const key=`${language}:${id}`,existing=cache.get(key);if(existing&&existing.expires>Date.now())return Response.json(existing.value,{headers});

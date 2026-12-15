@@ -19,8 +19,23 @@ String kindLabel(AppLocalizations text, ObjectKind kind) => switch (kind) {
   ObjectKind.extended => text.galaxyObject,
 };
 
-String objectKindLabel(AppLocalizations text, SkyObject object) =>
-    object.isGalaxy ? text.galaxyObject : kindLabel(text, object.kind);
+String objectKindLabel(AppLocalizations text, SkyObject object) {
+  if (object.isGalaxy) return text.galaxyObject;
+  return switch (object.subtype) {
+    'OCl' => text.openClusterObject,
+    'GCl' || 'Cl+N' => text.clusterObject,
+    '**' => text.doubleStarObject,
+    '*' => text.star,
+    'Neb' ||
+    'PN' ||
+    'HII' ||
+    'SNR' ||
+    'EmN' ||
+    'RfN' ||
+    'DrkN' => text.nebulaObject,
+    _ => kindLabel(text, object.kind),
+  };
+}
 
 class CatalogueScreen extends ConsumerStatefulWidget {
   const CatalogueScreen({super.key, this.pickTarget = false});

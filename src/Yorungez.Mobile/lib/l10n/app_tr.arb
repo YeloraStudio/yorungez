@@ -189,6 +189,8 @@
   "galaxyObject": "Gökada",
   "nebulaObject": "Bulutsu",
   "clusterObject": "Yıldız kümesi",
+  "openClusterObject": "Açık yıldız kümesi",
+  "doubleStarObject": "Çift yıldız",
   "dwellHelp": "Hedefi nişangâhta 1 saniye tut",
   "dwellSetting": "Nişangâhla seçim (1 sn)",
   "zoomSetting": "Gökyüzü haritasında yakınlaştırma",

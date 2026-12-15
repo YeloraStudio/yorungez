@@ -76,7 +76,7 @@ export default function SkyMap(props:Props){
       projected.current.fill(NaN);
       if(frame.canPublishAzimuth)for(let i=0;i<ids.length;i++){
         if(p.cameraOverlay&&frame.angles[i*2+1]<0)continue;
-        if((i>=catalog.stars.length+9&&i<catalog.stars.length+9+catalog.constellations.length&&!p.layers.constellations)||(i>=catalog.stars.length+9+catalog.constellations.length&&!p.layers.deepSky))continue;
+        if((i>=catalog.stars.length+9&&i<catalog.stars.length+9+catalog.constellations.length&&!p.layers.constellations)||(i>=catalog.stars.length+9+catalog.constellations.length&&!p.layers.deepSky&&ids[i]!==p.selected))continue;
         if(i>=catalog.stars.length+9+catalog.constellations.length&&day>.35&&frame.angles[i*2+1]>=0&&ids[i]!==p.selected)continue;
         const point=project(frame.vectors[i*3],frame.vectors[i*3+1],frame.vectors[i*3+2]);
         if(!point||point[0]<-18||point[0]>width+18||point[1]<-18||point[1]>height+18)continue;
@@ -120,7 +120,7 @@ export default function SkyMap(props:Props){
         for(let i=0;i<9;i++)if(day<.75||frame.angles[(sunIndex+i)*2+1]<0||SOLAR_IDS[i]===p.selected||i===0)label(sunIndex+i,p.text.celestialNames[SOLAR_IDS[i]],"#f0e5d1");
         if(day<.2)for(let i=0;i<32;i++)label(i,catalog.stars[i].name,"#c9c5c5");
         if(p.layers.constellations)catalog.constellations.forEach((c,i)=>label(sunIndex+9+i,c.names[p.language],"#c7aeb4"));
-        if(p.layers.deepSky)catalog.deepSky?.forEach((o,i)=>{const index=sunIndex+9+catalog.constellations.length+i,x=projected.current[index*2],y=projected.current[index*2+1];if(!Number.isFinite(x))return;ctx.beginPath();ctx.ellipse(x,y,7,4,-.5,0,Math.PI*2);ctx.strokeStyle="rgba(206,164,178,.75)";ctx.stroke();label(index,o.name,"#d7aab6");});
+        catalog.deepSky?.forEach((o,i)=>{if(!p.layers.deepSky&&o.id!==p.selected)return;const index=sunIndex+9+catalog.constellations.length+i,x=projected.current[index*2],y=projected.current[index*2+1];if(!Number.isFinite(x))return;ctx.beginPath();ctx.ellipse(x,y,7,4,-.5,0,Math.PI*2);ctx.strokeStyle="rgba(206,164,178,.75)";ctx.stroke();label(index,o.name,"#d7aab6");});
       }
       // CPU fallback uses the same inverse projection at every tilt, including zenith/nadir.
       if(p.layers.landscape&&!natural.gpu){
