@@ -117,8 +117,18 @@ Future<void> main() async {
       extension['source']['url'] != pinnedOpenNgc['url']) {
     throw StateError('Unsupported OpenNGC supplement');
   }
+  final additionalAliases =
+      extension['aliasesById'] as Map<String, dynamic>? ?? const {};
   final deepSky = [
-    ...overlays['deepSky'] as List,
+    for (final object
+        in (overlays['deepSky'] as List).cast<Map<String, dynamic>>())
+      {
+        ...object,
+        'aliases': {
+          ...object['aliases'] as List,
+          ...?(additionalAliases[object['id']] as List?),
+        }.toList(),
+      },
     ...extension['deepSky'] as List,
   ];
   final dsoBytes = utf8.encode(

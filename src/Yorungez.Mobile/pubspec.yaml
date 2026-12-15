@@ -1,7 +1,7 @@
 name: yorungez
 description: "Yorungez: an advertising-free astronomy application for Android and iOS."
 publish_to: 'none'
-version: 0.1.4+2012
+version: 0.1.5+2013
 
 environment:
   sdk: ^3.11.4

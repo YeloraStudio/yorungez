@@ -10,6 +10,7 @@ import 'package:intl/intl.dart';
 import '../../app/providers.dart';
 import '../../catalogue/data/catalogue_repository.dart';
 import '../../catalogue/domain/sky_object.dart';
+import '../../catalogue/presentation/catalogue_screen.dart';
 import '../../l10n/generated/app_localizations.dart';
 import '../data/mobile_services.dart';
 import '../data/native_pose_source.dart';
@@ -27,6 +28,8 @@ import '../data/device_location.dart';
 import '../../account/account_models.dart';
 import '../../account/account_widgets.dart';
 import '../../planning/planning_time.dart';
+
+enum _LocationRequest { automatic, userInitiated }
 
 class SkyScreen extends ConsumerStatefulWidget {
   const SkyScreen({super.key, this.initialObserver});
@@ -77,8 +80,9 @@ class _SkyScreenState extends ConsumerState<SkyScreen>
   bool _loading = true,
       _active = true,
       _calculating = false,
-      _locating = false,
       _cameraBusy = false;
+  _LocationRequest? _locationRequest;
+  bool get _locating => _locationRequest != null;
   bool _muted = false, _following = false, _cameraPrepared = false;
   bool _dwellEnabled = true, _zoomEnabled = false;
   int? _onboarding = 0;
@@ -275,7 +279,13 @@ class _SkyScreenState extends ConsumerState<SkyScreen>
       return;
     }
     _deviceRetryAt = DateTime.now().add(const Duration(minutes: 1));
-    if (mounted) setState(() => _locating = true);
+    if (mounted) {
+      setState(() {
+        _locationRequest = request
+            ? _LocationRequest.userInitiated
+            : _LocationRequest.automatic;
+      });
+    }
     var generation = _generation;
     try {
       final source = ref.read(deviceLocationProvider);
@@ -317,7 +327,7 @@ class _SkyScreenState extends ConsumerState<SkyScreen>
         setState(() => _issue = 'gps');
       }
     } finally {
-      if (mounted) setState(() => _locating = false);
+      if (mounted) setState(() => _locationRequest = null);
     }
   }
 
@@ -1096,12 +1106,7 @@ class _SkyScreenState extends ConsumerState<SkyScreen>
       ),
       ObjectKind.constellation =>
         point.altitude >= 0 ? t.constellationAbove : t.constellationBelow,
-      ObjectKind.deepSky =>
-        object.isGalaxy
-            ? t.galaxyObject
-            : object.subtype.contains('Cl')
-            ? t.clusterObject
-            : t.nebulaObject,
+      ObjectKind.deepSky => objectKindLabel(t, object),
     };
   }
 
@@ -1369,8 +1374,10 @@ class _SkyScreenState extends ConsumerState<SkyScreen>
             .catchError((Object _) {}),
       );
     }
+    final waitingForAutomaticLocation =
+        _observer == null && _locationRequest == _LocationRequest.automatic;
     final location = _observer == null
-        ? t.locationNeeded
+        ? (waitingForAutomaticLocation ? t.loading : t.locationNeeded)
         : '${_observer!.example
                   ? t.exampleLocation
                   : _observer!.device
@@ -1759,7 +1766,10 @@ class _SkyScreenState extends ConsumerState<SkyScreen>
                         ),
                       ),
                     ),
-                  if (_onboarding == null && _observer == null && !_loading)
+                  if (_onboarding == null &&
+                      _observer == null &&
+                      !_loading &&
+                      !waitingForAutomaticLocation)
                     Center(
                       child: ConstrainedBox(
                         constraints: const BoxConstraints(maxWidth: 400),
@@ -1790,7 +1800,8 @@ class _SkyScreenState extends ConsumerState<SkyScreen>
                         ),
                       ),
                     ),
-                  if (_observer != null &&
+                  if (waitingForAutomaticLocation ||
+                      _observer != null &&
                           frame == null &&
                           _issue != 'calculation' ||
                       _loading)

@@ -102,7 +102,8 @@ final class SkyObject {
   final String? regionId;
   final Map<String, String> regionNotes;
   bool get isGalaxy =>
-      kind == ObjectKind.extended || subtype == 'G' || subtype == 'GPair';
+      kind == ObjectKind.extended ||
+      const {'G', 'GPair', 'GTrpl', 'GGroup'}.contains(subtype);
 
   String name(String language) => names[language] ?? names['en'] ?? id;
 
@@ -138,16 +139,60 @@ String normalizeSearch(String value) {
   return result.replaceAll(RegExp(r'[^a-z0-9]'), '');
 }
 
+final _leadingEnglishArticle = RegExp(r'^the[\s-]+', caseSensitive: false);
+final _esoIdentifier = RegExp(
+  r'^eso\s*0*([0-9]+)[\s\-\u2010-\u2015]+0*([0-9]+)$',
+  caseSensitive: false,
+);
+final _catalogueIdentifier = RegExp(
+  r'^(hip|hyg|ngc|ic|messier|m|melotte|mel|ugc|pgc|caldwell|c|collinder|cr|hcg|barnard|b|hd|sao|mwsc|ugca|leda|lbn|ldn)'
+  r'0*([0-9]+)([a-z](?:[0-9]+)?)?$',
+);
+
+String _withoutArticle(String value) =>
+    value.trim().replaceFirst(_leadingEnglishArticle, '');
+
+String? _identifierKey(String value, String normalized) {
+  if (normalized.startsWith('eso')) {
+    if (_esoIdentifier.firstMatch(value) case final eso?) {
+      return 'eso${eso.group(1)} ${eso.group(2)}';
+    }
+  }
+  final identifier = _catalogueIdentifier.firstMatch(normalized);
+  if (identifier == null) return null;
+  final prefix = switch (identifier.group(1)!) {
+    'messier' => 'm',
+    'melotte' => 'mel',
+    'caldwell' => 'c',
+    'collinder' => 'cr',
+    'barnard' => 'b',
+    final prefix => prefix,
+  };
+  return '$prefix${identifier.group(2)}${identifier.group(3) ?? ''}';
+}
+
 List<SkyObject> searchObjects(List<SkyObject> objects, String query) {
-  final term = normalizeSearch(query);
-  if (term.isEmpty) return objects;
+  final queryText = _withoutArticle(query);
+  final text = normalizeSearch(queryText);
+  if (text.isEmpty) return objects;
+  final identifier = _identifierKey(queryText, text);
+  final term = identifier ?? text;
+  String? searchKey(String value) {
+    final label = _withoutArticle(value);
+    final normalized = normalizeSearch(label);
+    return identifier == null ? normalized : _identifierKey(label, normalized);
+  }
+
   final matches = <(SkyObject, int, int)>[];
   for (final object in objects) {
     var best = 3;
     for (final alias in object.searchTerms) {
-      final normalized = normalizeSearch(alias);
+      final normalized = searchKey(alias);
+      if (normalized == null) continue;
       final score = normalized == term
           ? 0
+          : identifier != null
+          ? 3
           : normalized.startsWith(term)
           ? 1
           : normalized.contains(term)
@@ -157,7 +202,7 @@ List<SkyObject> searchObjects(List<SkyObject> objects, String query) {
     }
     if (best < 3) {
       final hasName = object.names.values.any(
-        (name) => normalizeSearch(name) == term,
+        (name) => searchKey(name) == term,
       );
       matches.add((object, best, hasName ? 0 : 1));
     }

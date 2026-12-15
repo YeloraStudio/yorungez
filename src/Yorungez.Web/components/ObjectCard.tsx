@@ -5,7 +5,7 @@ import ObjectCardShell from './ObjectCardShell';
 import photos from "../generated/object-photos.json";
 import type {ArchiveImage} from "../lib/object-media.ts";
 import { messages } from "../lib/i18n.ts";
-import { explorerText } from "../lib/explorer-text.ts";
+import { deepSkyCategory, explorerText } from "../lib/explorer-text.ts";
 import { objectCategory } from "../lib/sky/frame-contract.ts";
 import type { SkyFrame } from "../lib/sky/frame-contract.ts";
 import type { Language, SkyCatalog } from "../lib/sky/types.ts";
@@ -20,10 +20,12 @@ export default function ObjectCard({object,catalog,frame,language,onClose,onFocu
  const solar=object.kind==="solar"?object.index-catalog.stars.length:-1;
  const az=frame?.angles[object.index*2]??NaN,alt=frame?.angles[object.index*2+1]??NaN;
  const format=(n:number,digits=1)=>Number.isFinite(n)?new Intl.NumberFormat(language,{maximumFractionDigits:digits,minimumFractionDigits:digits}).format(n):"—";
- const kind=dso?(t.dsoTypes[dso.type as keyof typeof t.dsoTypes]??t.deepSky):t[objectCategory(object.kind,object.id)];
+ const kind=dso?deepSkyCategory(dso.type,language):t[objectCategory(object.kind,object.id)];
+ const subtitle=dso?[...new Set([dso.name,dso.designation])].filter(label=>label!==object.name).join(' · ')||dso.designation
+  :star?.hip?"HIP "+star.hip+" · "+object.id:object.id;
  const v=visualText[language];
  const shortExtract=article?(article.extract.length>180?article.extract.slice(0,180).replace(/\s+\S*$/,"")+"…":article.extract):"";
- return <ObjectCardShell id={object.id} name={object.name} category={kind} subtitle={`${star?.hip?`HIP ${star.hip} · `:""}${dso?.designation??object.id}`} closeLabel={t.closeCard} onClose={onClose} compact={compact} language={language} onExpand={onExpand} onCollapse={onCollapse}>
+ return <ObjectCardShell id={object.id} name={object.name} category={kind} subtitle={subtitle} closeLabel={t.closeCard} onClose={onClose} compact={compact} language={language} onExpand={onExpand} onCollapse={onCollapse}>
   <ObjectVisual object={object} catalog={catalog} frame={frame} language={language} image={(photos as Record<string,ArchiveImage>)[object.id]??article?.image??null}/>
   <div className="object-about">  {state==="loading"&&<p className="muted" role="status">{t.articleLoading}</p>}
   {state==="error"&&<p className="muted">{t.articleUnavailable} <button className="inline-term" onClick={()=>setAttempt(a=>a+1)}>{t.retry}</button></p>}

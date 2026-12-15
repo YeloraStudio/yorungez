@@ -205,6 +205,8 @@
   "galaxyObject": "Galaxy",
   "nebulaObject": "Nebula",
   "clusterObject": "Star cluster",
+  "openClusterObject": "Open star cluster",
+  "doubleStarObject": "Double star",
   "dwellHelp": "Hold a target in the reticle for 1 second",
   "dwellSetting": "Reticle auto-select (1 s)",
   "zoomSetting": "Sky map zoom",

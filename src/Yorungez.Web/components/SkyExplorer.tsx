@@ -36,8 +36,8 @@ import featureData from '../generated/sky-features.json';
 import type { SelectedObject } from "./ObjectCard";
 type SearchTarget=SelectedObject|{id:string;name:string;kind:'feature';index:-1};
 import { messages } from "../lib/i18n.ts";
-import { explorerText } from "../lib/explorer-text.ts";
-import {findObjects,objectSearchEntry} from "../lib/sky/object-search.ts";
+import { deepSkyCategory, explorerText } from "../lib/explorer-text.ts";
+import {deepSkySearchLabels,discoverySearchLabels,findObjects,objectSearchEntry} from "../lib/sky/object-search.ts";
 import { SOLAR_IDS, objectCategory } from "../lib/sky/frame-contract.ts";
 import type { SkyFrame } from "../lib/sky/frame-contract.ts";
 import { SkyWorkerClient } from "../lib/sky/worker-client.ts";
@@ -136,20 +136,29 @@ export default function SkyExplorer({initialLanguage}:{initialLanguage:Language}
   geoTimer.current=setTimeout(()=>{if(generation===geoGeneration.current){geoGeneration.current++;geoPending.current=false;setGeoState("timeout")}},12000);
   navigator.geolocation.getCurrentPosition(position=>{if(generation!==geoGeneration.current)return;geoPending.current=false;clearTimeout(geoTimer.current);try{const next=positionContext(position,current.current);setContext(next);setDraftLat(String(next.latitude));setDraftLon(String(next.longitude));setZoneOverride(null);setGeoState("ready")}catch{setGeoState("unavailable")}},error=>{if(generation!==geoGeneration.current)return;geoPending.current=false;clearTimeout(geoTimer.current);setGeoState(error.code===1?"denied":error.code===3?"timeout":"unavailable")},{enableHighAccuracy:true,maximumAge:0,timeout:10000});
  }
+ const deepSkyById=useMemo(()=>new Map(catalog?.deepSky?.map(object=>[object.id,object])),[catalog]);
  const objects=useMemo<SelectedObject[]>(()=>catalog?[
   ...catalog.stars.map((s,index)=>({id:s.id,name:s.name,kind:"star" as const,index})),
   ...SOLAR_IDS.map((id,i)=>({id,name:messages[language].celestialNames[id],kind:"solar" as const,index:catalog.stars.length+i})),
   ...catalog.constellations.map((c,i)=>({id:c.id,name:c.names[language],kind:"constellation" as const,index:catalog.stars.length+9+i})),
-  ...(catalog.deepSky??[]).map((d,i)=>({id:d.id,name:d.name,kind:"deepSky" as const,index:catalog.stars.length+9+catalog.constellations.length+i}))
+  ...(catalog.deepSky??[]).map((d,i)=>({id:d.id,name:d.names?.[language]??d.name,kind:"deepSky" as const,index:catalog.stars.length+9+catalog.constellations.length+i}))
  ]:[],[catalog,language]);
  const searchable=useMemo(()=>{const rows=objects.map(object=>{
   let aliases:string[]=[];if(catalog&&object.kind==="star"){const star=catalog.stars[object.index];aliases=[star.designation,...(star.hip?[`HIP ${star.hip}`]:[])]}
   if(catalog&&object.kind==="constellation"){const c=catalog.constellations.find(c=>c.id===object.id)!;aliases=[c.iau,c.names.tr,c.names.en]}
-  if(catalog&&object.kind==="deepSky"){const d=catalog.deepSky!.find(d=>d.id===object.id)!;aliases=[d.designation,...d.aliases,...(d.name==='M31'?['Andromeda Galaxy','Andromeda Galaksisi']:[])]}
+  if(object.kind==="deepSky")aliases=deepSkySearchLabels(deepSkyById.get(object.id)!);
   if(object.kind==="solar")aliases=[messages.tr.celestialNames[object.id as keyof typeof messages.tr.celestialNames],messages.en.celestialNames[object.id as keyof typeof messages.en.celestialNames]];
+  aliases.push(...discoverySearchLabels(catalog?.searchNames?.[object.id]));
   return objectSearchEntry<SearchTarget>(object,[object.name,object.id,...aliases]);
- });const f=featureData.milkyWay;return [...rows,objectSearchEntry<SearchTarget>({id:f.id,name:f.names[language],kind:'feature',index:-1},[...f.aliases,f.names.en,f.names.tr])]},[objects,catalog,language]);
- const found=findObjects(searchable,query);
+ });const f=featureData.milkyWay;return [...rows,objectSearchEntry<SearchTarget>({id:f.id,name:f.names[language],kind:'feature',index:-1},[...f.aliases,f.names.en,f.names.tr])]},[objects,catalog,deepSkyById,language]);
+ const found=useMemo(()=>findObjects(searchable,query),[searchable,query]);
+ function searchSubtitle(object:SearchTarget){
+  if(object.kind==='feature')return language==='tr'?'Galaksi · içinde bulunduğumuz galaksi':'Galaxy · our home galaxy';
+  const dso=deepSkyById.get(object.id);
+  if(!dso)return t[objectCategory(object.kind,object.id)]+' · '+object.id;
+  const labels=[deepSkyCategory(dso.type,language),dso.name,dso.designation];
+  return [...new Set(labels.filter(label=>label!==object.name))].join(' · ');
+ }
  const chosen=objects.find(o=>o.id===selected),shown=frame?.context??context;
  const alignmentReference=!pointingContext?null:chosen?(chosen.id==='sun'||!frame||frame.angles[chosen.index*2+1]<0||chosen.kind==='constellation'||Math.abs(frame.angles[chosen.index*2+1])>85?null:{name:chosen.name,azimuth:frame.angles[chosen.index*2],altitude:frame.angles[chosen.index*2+1]}):camera.altitude<0||camera.altitude>85?null:{name:language==='tr'?'Haritanın merkezindeki bilinen gerçek yön':'Known real direction at the map centre',azimuth:camera.azimuth,altitude:camera.altitude};
  const numberFormats=useMemo(()=>new Map([0,1,6].map(digits=>[digits,new Intl.NumberFormat(language,{maximumFractionDigits:digits,minimumFractionDigits:digits})])),[language]);
@@ -214,7 +223,7 @@ export default function SkyExplorer({initialLanguage}:{initialLanguage:Language}
    {cameraVisible&&phone.stream&&<RearCameraView stream={phone.stream} onEnded={phone.stopCamera}/>}{catalog&&<SkyMap tracking={phone.state==='tracking'} cameraOverlay={cameraVisible} cameraPreview={cameraVisible&&phone.state!=='tracking'} catalog={catalog} frame={frame} camera={camera} onCamera={manualCamera} language={language} text={messages[language]} selected={selected} layers={cameraVisible?{...layers,atmosphere:false,landscape:false}:layers} onSelect={id=>select(id)}/>}
    <div className="floating-brand"><button className="icon-button glass menu-button" aria-label={t.openMenu} onClick={()=>setModal("menu")}><Icon name="menu"/></button><div className="sky-brand-identity"><BrandLogo name={siteName[language]}/><h1>{homeTitle[language].replace(' | ',' · ')}</h1></div></div>
    <div className="search-wrap glass"><Icon name="search"/><input id="sky-search" ref={search} value={query} placeholder={t.searchHelp} aria-label={t.search} autoComplete="off" onChange={e=>setQuery(e.target.value)} onKeyDown={e=>{if(e.key==="Escape")setQuery("");if(e.key==="Enter"&&found[0]){e.preventDefault();select(found[0].id,true)}}}/>{query&&<button className="icon-button" aria-label={t.clear} onClick={()=>setQuery("")}>×</button>}
-    {query&&<div id="search-results" className="search-results glass">{found.length?found.map(object=><button key={object.id} onClick={()=>select(object.id,true)}><span>{object.kind==="deepSky"||object.kind==='feature'?"◎":object.kind==="constellation"?"⌁":"✧"}</span><span>{object.id==='dso-ngc0224'?`${object.name} · ${language==='tr'?'Andromeda Galaksisi':'Andromeda Galaxy'}`:object.name}<small>{object.kind==='feature'?(language==='tr'?'Galaksi · içinde bulunduğumuz galaksi':'Galaxy · our home galaxy'):t[objectCategory(object.kind,object.id)]} · {object.id}</small></span><Icon name="arrow" size={15}/></button>):<p>{t.noResults}</p>}</div>}
+    {query&&<div id="search-results" className="search-results glass">{found.length?found.map(object=><button key={object.id} onClick={()=>select(object.id,true)}><span>{object.kind==="deepSky"||object.kind==='feature'?"◎":object.kind==="constellation"?"⌁":"✧"}</span><span>{object.name}<small>{searchSubtitle(object)}</small></span><Icon name="arrow" size={15}/></button>):<p>{t.noResults}</p>}</div>}
    </div>
    {(!frame||loadState==="error")&&<div className="map-status glass" role="status">{loadState!=="error"&&<span className="orbit-spinner"/>}<span>{loadState==="error"?(fetchError?t.fetchError:t.computeError):loadState==="catalog"?t.catalogLoading:t.calculationLoading}</span>{loadState==="error"&&<button className="primary-button" onClick={()=>catalog?setComputeAttempt(a=>a+1):setFetchAttempt(a=>a+1)}>{t.retry}</button>}</div>}
    {frame&&!frame.canPublishAzimuth&&<p className="polar-notice glass" role="status">{t.polar}</p>}
